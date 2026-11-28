@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Send one frame or token tensor to the ESP32-S3 SNN over serial."""
+# to use: $tokens = 'C:\Users\ethan\Documents\Duke\Classes\Neuromorphic\Stanford_Murine_Processed_RFData_SNNV2\skip8_V2.1_1127\tokens\float32'
+# python tools/send_snn.py COM11 --dummy
+# python tools/send_snn.py COM11 --normalized "$tokens\rat01_frame00.npy"
+
 import argparse
 from datetime import datetime, timezone
 import json

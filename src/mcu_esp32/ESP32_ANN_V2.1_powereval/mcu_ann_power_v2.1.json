@@ -1,0 +1,52 @@
+{
+  "runs": [
+    {
+      "mode": "power_benchmark",
+      "requested_seconds": 30,
+      "inferences": 41882,
+      "elapsed_us": 30000554,
+      "mean_us_per_inference": 716.311398691562,
+      "inferences_per_second": 1396.0408864449637,
+      "score": -0.9807845,
+      "rail_voltage_v": 3.3,
+      "cpu_mhz": 240,
+      "request_timestamp_utc": "2026-11-28T20:24:21.677065+00:00",
+      "input": "C:\\Users\\ethan\\Documents\\Duke\\Classes\\Neuromorphic\\Stanford_Murine_Processed_RFData_SNNV2\\skip8_V2.1_1127\\tokens\\float32\\rat01_frame00.npy",
+      "model": "analog_skip8",
+      "reference_score": -0.98078453540802,
+      "score_match": true
+    },
+    {
+      "mode": "power_benchmark",
+      "requested_seconds": 30,
+      "inferences": 27648,
+      "elapsed_us": 30000837,
+      "mean_us_per_inference": 1085.0997178819443,
+      "inferences_per_second": 921.5742880773628,
+      "score": -0.9807845,
+      "rail_voltage_v": 3.3,
+      "cpu_mhz": 160,
+      "request_timestamp_utc": "2026-11-28T20:27:33.911374+00:00",
+      "input": "C:\\Users\\ethan\\Documents\\Duke\\Classes\\Neuromorphic\\Stanford_Murine_Processed_RFData_SNNV2\\skip8_V2.1_1127\\tokens\\float32\\rat01_frame00.npy",
+      "model": "analog_skip8",
+      "reference_score": -0.98078453540802,
+      "score_match": true
+    },
+    {
+      "mode": "power_benchmark",
+      "requested_seconds": 30,
+      "inferences": 13690,
+      "elapsed_us": 30001090,
+      "mean_us_per_inference": 2191.4601899196496,
+      "inferences_per_second": 456.316753824611,
+      "score": -0.9807845,
+      "rail_voltage_v": 3.3,
+      "cpu_mhz": 80,
+      "request_timestamp_utc": "2026-11-28T20:30:40.651701+00:00",
+      "input": "C:\\Users\\ethan\\Documents\\Duke\\Classes\\Neuromorphic\\Stanford_Murine_Processed_RFData_SNNV2\\skip8_V2.1_1127\\tokens\\float32\\rat01_frame00.npy",
+      "model": "analog_skip8",
+      "reference_score": -0.98078453540802,
+      "score_match": true
+    }
+  ]
+}
