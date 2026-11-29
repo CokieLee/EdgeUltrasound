@@ -1,5 +1,4 @@
 """Check UPduino SNN V2 inference through the onboard FTDI."""
-"""Check UPduino SNN V2 inference through the onboard FTDI."""
 # to run:
 # $tokens = 'C:\Users\ethan\Documents\Duke\Classes\Neuromorphic\Stanford_Murine_Processed_RFData_SNNV2\skip8_V2.1_1127\tokens\float32'
 # One real frame with per-token checks

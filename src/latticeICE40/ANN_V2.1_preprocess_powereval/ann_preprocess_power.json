@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-11-29T06:17:13.921126+00:00",
+  "mode": "power_benchmark",
+  "scope": "flash read + RF preprocessing + ANN",
+  "image": "../flash_frame/build/rat01_frame00.bin",
+  "model_id": "7154f1d8cc03266c",
+  "clock_hz": 12000000,
+  "elapsed_cycles": 360298484,
+  "elapsed_seconds": 30.024873666666668,
+  "inferences": 28,
+  "mean_ms_per_inference": 1072.3169166666667,
+  "inferences_per_second": 0.9325601270084722,
+  "score_q20": -1028283,
+  "score_standardized": -0.980647087097168,
+  "expected_score_q20": -1028283,
+  "all_repeats_agree": true,
+  "rf_crc_match": null,
+  "token_crc_match": null,
+  "pass": true
+}

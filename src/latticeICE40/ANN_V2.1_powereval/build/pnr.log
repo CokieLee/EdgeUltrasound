@@ -1,0 +1,931 @@
+Info: constrained 'clk' to bel 'X19/Y0/io1'
+Info: constrained 'spi_sck' to bel 'X24/Y0/io0'
+Info: constrained 'spi_mosi' to bel 'X23/Y0/io0'
+Info: constrained 'spi_miso' to bel 'X23/Y0/io1'
+Info: constrained 'flash_cs_n' to bel 'X24/Y0/io1'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:     2400 LCs used as LUT4 only
+Info:      311 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      896 LCs used as DFF only
+Info: Packing carries..
+Info:       45 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        2 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk$SB_IO_IN (fanout 1219)
+Info: promoting flash_deselected_SB_LUT4_I2_O[1] [reset] (fanout 1114)
+Info: promoting link.rx_error_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I0_I3_SB_LUT4_O_I3_SB_LUT4_I3_I2_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_LUT4_I1_O_SB_LUT4_I3_1_O [cen] (fanout 64)
+Info: promoting link.rx_error_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I0_I3_SB_LUT4_O_I3_SB_LUT4_I3_I2_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_LUT4_I1_O_SB_LUT4_I3_5_O [cen] (fanout 64)
+Info: promoting link.rx_error_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I0_I3_SB_LUT4_O_I3_SB_LUT4_I3_I2_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_LUT4_I1_O_SB_LUT4_I3_O [cen] (fanout 64)
+Info: promoting link.rx_error_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I0_I3_SB_LUT4_O_I3_SB_LUT4_I3_I2_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_LUT4_I1_O_SB_LUT4_I3_3_O [cen] (fanout 64)
+Info: promoting $PACKER_GND_NET (fanout 6)
+Info: Constraining chains...
+Info:       25 LCs used to legalise carry chains.
+Info: Checksum: 0x5ba2abff
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    3679/   5280    69%
+Info: 	        ICESTORM_RAM:       8/     30    26%
+Info: 	               SB_IO:       5/     39    12%
+Info: 	               SB_GB:       7/      8    87%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       2/      8    25%
+Info: 	      ICESTORM_HFOSC:       0/      1     0%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       0/      4     0%
+Info: 	      SB_FILTER_50NS:       0/      2     0%
+
+Info: Placed 5 cells based on constraints.
+Info: Creating initial analytic placement for 3242 cells, random placement wirelen = 87553.
+Info:     at initial placer iter 0, wirelen = 935
+Info:     at initial placer iter 1, wirelen = 967
+Info:     at initial placer iter 2, wirelen = 964
+Info:     at initial placer iter 3, wirelen = 967
+Info: Running main analytical placer, max placement attempts per cell = 1712175.
+Info:     at iteration #1, type ALL: wirelen solved = 964, spread = 24164, legal = 25933; time = 0.51s
+Info:     at iteration #2, type ALL: wirelen solved = 1258, spread = 22062, legal = 24481; time = 0.07s
+Info:     at iteration #3, type ALL: wirelen solved = 1533, spread = 20242, legal = 23181; time = 0.09s
+Info:     at iteration #4, type ALL: wirelen solved = 2595, spread = 19146, legal = 22543; time = 0.36s
+Info:     at iteration #5, type ALL: wirelen solved = 3079, spread = 17148, legal = 20420; time = 0.75s
+Info:     at iteration #6, type ALL: wirelen solved = 3596, spread = 17010, legal = 19852; time = 0.07s
+Info:     at iteration #7, type ALL: wirelen solved = 4492, spread = 15388, legal = 17989; time = 0.07s
+Info:     at iteration #8, type ALL: wirelen solved = 5207, spread = 14825, legal = 17926; time = 0.08s
+Info:     at iteration #9, type ALL: wirelen solved = 5512, spread = 13878, legal = 17123; time = 0.08s
+Info:     at iteration #10, type ALL: wirelen solved = 5963, spread = 13799, legal = 16998; time = 0.06s
+Info:     at iteration #11, type ALL: wirelen solved = 6448, spread = 13751, legal = 16771; time = 0.06s
+Info:     at iteration #12, type ALL: wirelen solved = 6695, spread = 13531, legal = 16520; time = 0.06s
+Info:     at iteration #13, type ALL: wirelen solved = 6982, spread = 13312, legal = 16703; time = 0.06s
+Info:     at iteration #14, type ALL: wirelen solved = 7233, spread = 13104, legal = 17548; time = 0.06s
+Info:     at iteration #15, type ALL: wirelen solved = 7320, spread = 13236, legal = 16268; time = 0.06s
+Info:     at iteration #16, type ALL: wirelen solved = 7543, spread = 13429, legal = 17154; time = 0.06s
+Info:     at iteration #17, type ALL: wirelen solved = 7653, spread = 13271, legal = 17435; time = 0.07s
+Info:     at iteration #18, type ALL: wirelen solved = 7813, spread = 13694, legal = 17382; time = 0.06s
+Info:     at iteration #19, type ALL: wirelen solved = 8005, spread = 13183, legal = 17282; time = 0.06s
+Info:     at iteration #20, type ALL: wirelen solved = 7959, spread = 13388, legal = 16258; time = 0.06s
+Info:     at iteration #21, type ALL: wirelen solved = 8267, spread = 13151, legal = 17048; time = 0.06s
+Info:     at iteration #22, type ALL: wirelen solved = 8352, spread = 12899, legal = 16288; time = 0.06s
+Info:     at iteration #23, type ALL: wirelen solved = 8398, spread = 13126, legal = 17117; time = 0.06s
+Info:     at iteration #24, type ALL: wirelen solved = 8424, spread = 13368, legal = 16053; time = 0.06s
+Info:     at iteration #25, type ALL: wirelen solved = 8587, spread = 13194, legal = 16071; time = 0.06s
+Info:     at iteration #26, type ALL: wirelen solved = 8643, spread = 13059, legal = 16431; time = 0.06s
+Info:     at iteration #27, type ALL: wirelen solved = 8748, spread = 13210, legal = 15903; time = 0.06s
+Info:     at iteration #28, type ALL: wirelen solved = 8861, spread = 13053, legal = 16855; time = 0.06s
+Info:     at iteration #29, type ALL: wirelen solved = 9001, spread = 13150, legal = 17457; time = 0.06s
+Info:     at iteration #30, type ALL: wirelen solved = 9064, spread = 12887, legal = 16693; time = 0.06s
+Info:     at iteration #31, type ALL: wirelen solved = 9040, spread = 12975, legal = 16022; time = 0.06s
+Info:     at iteration #32, type ALL: wirelen solved = 9105, spread = 12801, legal = 16519; time = 0.06s
+Info: HeAP Placer Time: 4.41s
+Info:   of which solving equations: 1.62s
+Info:   of which spreading cells: 0.18s
+Info:   of which strict legalisation: 1.86s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 3813, wirelen = 15903
+Info:   at iteration #5: temp = 0.000000, timing cost = 3865, wirelen = 13698
+Info:   at iteration #10: temp = 0.000000, timing cost = 3889, wirelen = 13151
+Info:   at iteration #15: temp = 0.000000, timing cost = 3834, wirelen = 12753
+Info:   at iteration #20: temp = 0.000000, timing cost = 3824, wirelen = 12535
+Info:   at iteration #25: temp = 0.000000, timing cost = 3796, wirelen = 12447
+Info:   at iteration #28: temp = 0.000000, timing cost = 3894, wirelen = 12425 
+Info: SA placement time 3.96s
+
+Info: Max frequency for clock '$PACKER_GND_NET_$glb_clk': 256.81 MHz (PASS at 12.00 MHz)
+Info: Max frequency for clock    'clk$SB_IO_IN_$glb_clk': 19.09 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                          -> <async>                         : 4.73 ns
+Info: Max delay <async>                          -> posedge clk$SB_IO_IN_$glb_clk   : 4.01 ns
+Info: Max delay posedge $PACKER_GND_NET_$glb_clk -> posedge clk$SB_IO_IN_$glb_clk   : 26.28 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk    -> <async>                         : 16.80 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk    -> posedge $PACKER_GND_NET_$glb_clk: 30.98 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 24 endpoint(s)
+Info:          + represents [1,24) endpoint(s)
+Info: [ 30952,  33377) |+
+Info: [ 33377,  35802) |*+
+Info: [ 35802,  38227) |********+
+Info: [ 38227,  40652) |*********+
+Info: [ 40652,  43077) |********+
+Info: [ 43077,  45502) |***+
+Info: [ 45502,  47927) |+
+Info: [ 47927,  50352) |+
+Info: [ 50352,  52777) | 
+Info: [ 52777,  55202) |+
+Info: [ 55202,  57627) |**+
+Info: [ 57627,  60052) |******+
+Info: [ 60052,  62477) |********+
+Info: [ 62477,  64902) |********+
+Info: [ 64902,  67327) |*************+
+Info: [ 67327,  69752) |************************************************************ 
+Info: [ 69752,  72177) |*******+
+Info: [ 72177,  74602) |*********+
+Info: [ 74602,  77027) |*********+
+Info: [ 77027,  79452) |****************+
+Info: Checksum: 0x537bbba9
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 12274 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       54        945 |   54   945 |     11374|      -1.37      -1.37|
+Info:       2000 |      192       1807 |  138   862 |     10685|       0.49      -0.88|
+Info:       3000 |      584       2415 |  392   608 |     10198|       0.32      -0.57|
+Info:       4000 |      784       3215 |  200   800 |      9617|       0.61       0.04|
+Info:       5000 |     1042       3957 |  258   742 |      9148|       0.59       0.63|
+Info:       6000 |     1268       4711 |  226   754 |      8623|       0.72       1.35|
+Info:       7000 |     1533       5367 |  265   656 |      8124|       0.41       1.76|
+Info:       8000 |     1779       6095 |  246   728 |      7532|       0.37       2.13|
+Info:       9000 |     2046       6824 |  267   729 |      7012|       0.36       2.48|
+Info:      10000 |     2386       7483 |  340   659 |      6525|       0.46       2.95|
+Info:      11000 |     2738       8131 |  352   648 |      6123|       0.50       3.45|
+Info:      12000 |     3229       8640 |  491   509 |      5838|       0.42       3.87|
+Info:      13000 |     3719       9150 |  490   510 |      5524|       0.39       4.26|
+Info:      14000 |     4097       9753 |  378   603 |      5143|       0.56       4.82|
+Info:      15000 |     4555      10268 |  458   515 |      4965|       0.61       5.44|
+Info:      16000 |     4971      10843 |  416   575 |      4758|       0.55       5.99|
+Info:      17000 |     5456      11358 |  485   515 |      4627|       0.60       6.59|
+Info:      18000 |     5915      11898 |  459   540 |      4457|       0.63       7.22|
+Info:      19000 |     6376      12437 |  461   539 |      4208|       0.59       7.81|
+Info:      20000 |     6876      12936 |  500   499 |      3980|       0.52       8.33|
+Info:      21000 |     7358      13454 |  482   518 |      3866|       0.55       8.88|
+Info:      22000 |     7863      13948 |  505   494 |      3689|       0.51       9.38|
+Info:      23000 |     8363      14448 |  500   500 |      3504|       0.51       9.89|
+Info:      24000 |     8868      14915 |  505   467 |      3274|       0.54      10.43|
+Info:      25000 |     9339      15406 |  471   491 |      3023|       0.52      10.95|
+Info:      26000 |     9883      15862 |  544   456 |      2880|       0.52      11.47|
+Info:      27000 |    10375      16370 |  492   508 |      2724|       0.56      12.04|
+Info:      28000 |    10886      16858 |  511   488 |      2539|       0.46      12.50|
+Info:      29000 |    11477      17267 |  591   409 |      2401|       0.59      13.09|
+Info:      30000 |    12025      17719 |  548   452 |      2282|       0.76      13.85|
+Info:      31000 |    12523      18195 |  498   476 |      2097|       0.51      14.36|
+Info:      32000 |    13020      18698 |  497   503 |      1824|       0.39      14.75|
+Info:      33000 |    13588      19130 |  568   432 |      1723|       0.55      15.30|
+Info:      34000 |    14122      19569 |  534   439 |      1645|       0.48      15.79|
+Info:      35000 |    14691      19973 |  569   404 |      1542|       0.66      16.45|
+Info:      36000 |    15128      20503 |  437   530 |      1305|       0.41      16.86|
+Info:      37000 |    15489      21141 |  361   638 |      1030|       0.36      17.22|
+Info:      38000 |    15940      21681 |  451   540 |       801|       0.43      17.66|
+Info:      39000 |    16173      22436 |  233   755 |       176|       0.47      18.13|
+Info:      39272 |    16243      22638 |   70   202 |         0|       0.18      18.31|
+Info: Routing complete.
+Info: Router1 time 18.31s
+Info: Checksum: 0xf694ad20
+
+Info: Critical path report for clock '$PACKER_GND_NET_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.10  0.10 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_DSP.O_16
+Info:    routing  2.99  3.09 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16 (25,5) -> (25,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_DSP.D_0
+Info:      setup  0.10  3.19 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_DSP.D_0
+Info: 0.20 ns logic, 2.99 ns routing
+
+Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source stream.core.weight_lo.0.0_RADDR_SB_LUT4_O_I1_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_I2_SB_LUT4_I3_O_SB_DFFER_D_E_SB_DFFER_E_1_D_SB_LUT4_O_LC.O
+Info:    routing  4.04  5.43 Net link.outgoing_SB_DFFESR_Q_3_D_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I0[1] (20,8) -> (9,7)
+Info:                          Sink link.outgoing_SB_DFFESR_Q_2_D_SB_LUT4_O_I3_SB_LUT4_O_2_I0_SB_DFFER_Q_D_SB_LUT4_O_I0_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.68  6.10 Source link.outgoing_SB_DFFESR_Q_2_D_SB_LUT4_O_I3_SB_LUT4_O_2_I0_SB_DFFER_Q_D_SB_LUT4_O_I0_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  6.10 Net stream.core.weight_lo.0.0_RADDR_SB_LUT4_O_I1_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_I2_SB_LUT4_O_I3 (9,7) -> (9,7)
+Info:                          Sink stream.core.weight_lo.0.0_RADDR_SB_LUT4_O_I1_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_I2_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  6.38 Source stream.core.weight_lo.0.0_RADDR_SB_LUT4_O_I1_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_I2_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  7.04 Net $nextpnr_ICESTORM_LC_19$I3 (9,7) -> (9,7)
+Info:                          Sink $nextpnr_ICESTORM_LC_19.I3
+Info:      logic  0.87  7.92 Source $nextpnr_ICESTORM_LC_19.O
+Info:    routing  3.49  11.41 Net link.outgoing_SB_DFFESR_Q_1_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I1[2] (9,7) -> (3,6)
+Info:                          Sink link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I0_SB_LUT4_I0_O_SB_LUT4_I3_LC.I2
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  1.21  12.62 Source link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I0_SB_LUT4_I0_O_SB_LUT4_I3_LC.O
+Info:    routing  1.76  14.38 Net link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I0_SB_LUT4_I0_O_SB_LUT4_I3_O[1] (3,6) -> (4,6)
+Info:                          Sink link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I0_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.23  15.61 Source link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I0_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  3.60  19.21 Net link.outgoing_SB_DFFESR_Q_5_D_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_I0_O_SB_LUT4_O_1_I0_SB_LUT4_I1_I0_SB_LUT4_I0_O_SB_LUT4_I3_O_SB_LUT4_I3_O[1] (4,6) -> (8,13)
+Info:                          Sink stream.core.token.0.0_RDATA_3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I0_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_2_I1_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  20.08 Source stream.core.token.0.0_RDATA_3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I0_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_2_I1_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  2.95  23.03 Net link.outgoing_SB_DFFESR_Q_7_D_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I3_O[3] (8,13) -> (5,10)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_I1_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  23.91 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_I1_SB_LUT4_O_LC.O
+Info:    routing  2.95  26.86 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_I1[2] (5,10) -> (7,8)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.I2
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.61  27.47 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.56  28.03 Net link.outgoing_SB_DFFESR_Q_5_D_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_I0_O_SB_LUT4_O_1_I0_SB_LUT4_I1_I0_SB_LUT4_I0_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O[3] (7,8) -> (7,9)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  28.30 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  28.30 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,9) -> (7,9)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  28.58 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  28.58 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,9) -> (7,9)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  28.86 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  28.86 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,9) -> (7,9)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  29.14 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  29.14 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O[3] (7,9) -> (7,9)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  29.42 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  29.42 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,9) -> (7,9)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  29.69 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  29.69 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,9) -> (7,9)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  29.97 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  29.97 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O[3] (7,9) -> (7,9)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  30.25 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.56  30.81 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,9) -> (7,10)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  31.08 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  31.08 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,10) -> (7,10)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  31.36 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  31.36 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O[3] (7,10) -> (7,10)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  31.64 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  31.64 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,10) -> (7,10)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  31.92 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  31.92 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,10) -> (7,10)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  32.20 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  32.20 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O[3] (7,10) -> (7,10)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  32.47 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  32.47 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,10) -> (7,10)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  32.75 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  32.75 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,10) -> (7,10)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  33.03 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.56  33.59 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O[3] (7,10) -> (7,11)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  33.86 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  33.86 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,11) -> (7,11)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  34.14 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  34.14 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,11) -> (7,11)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  34.42 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  34.42 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O[3] (7,11) -> (7,11)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  34.70 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  34.70 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,11) -> (7,11)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  34.98 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  34.98 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,11) -> (7,11)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  35.25 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  35.25 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_I3_O[3] (7,11) -> (7,11)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  35.53 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  35.53 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI (7,11) -> (7,11)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  35.81 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  1.22  37.03 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI (7,11) -> (7,12)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:71.39-71.76
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  37.90 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_LC.O
+Info:    routing  1.76  39.66 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_I3_O[2] (7,12) -> (8,12)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.I2
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:72.34-72.70
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.61  40.27 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.66  40.93 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,12) -> (8,12)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:72.34-72.70
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  41.81 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.O
+Info:    routing  2.85  44.65 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O[1] (8,12) -> (11,12)
+Info:                          Sink stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:124.48-124.77
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  45.53 Source stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  47.29 Net stream.core.token.0.3_RDATA_3_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_I3_O[3] (11,12) -> (11,12)
+Info:                          Sink link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I0_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  48.16 Source link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I0_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  3.49  51.66 Net link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I0_SB_LUT4_I2_O_SB_LUT4_O_I3[1] (11,12) -> (17,14)
+Info:                          Sink link.outgoing_SB_DFFESR_Q_1_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_I2_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  52.53 Source link.outgoing_SB_DFFESR_Q_1_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_I2_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  54.29 Net link.outgoing_SB_DFFESR_Q_1_D_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_DFFER_Q_D_SB_LUT4_O_I2[3] (17,14) -> (18,14)
+Info:                          Sink link.outgoing_SB_DFFESR_Q_1_D_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_DFFER_Q_D_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      setup  0.82  55.12 Source link.outgoing_SB_DFFESR_Q_1_D_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_DFFER_Q_D_SB_LUT4_O_LC.I3
+Info: 20.49 ns logic, 34.63 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> '<async>':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source flash_cs_n$sb_io.D_IN_0
+Info:    routing  1.76  1.76 Net flash_cs_n$SB_IO_IN (24,0) -> (23,1)
+Info:                          Sink spi_miso_$_TBUF__Y_E_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               rtl/spi_byte_link.sv:5.57-5.67
+Info:      logic  1.21  2.97 Source spi_miso_$_TBUF__Y_E_SB_LUT4_O_LC.O
+Info:    routing  1.76  4.73 Net spi_miso_$_TBUF__Y_E (23,1) -> (23,0)
+Info:                          Sink spi_miso$sb_io.OUTPUT_ENABLE
+Info: 1.21 ns logic, 3.52 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source spi_mosi$sb_io.D_IN_0
+Info:    routing  2.95  2.95 Net spi_mosi$SB_IO_IN (23,0) -> (24,2)
+Info:                          Sink link.mosi_SB_DFFSR_Q_1_DFFLC.I0
+Info:                          Defined in:
+Info:                               rtl/top_upduino_spi.sv:5.36-5.44
+Info:      setup  1.23  4.19 Source link.mosi_SB_DFFSR_Q_1_DFFLC.I0
+Info: 1.23 ns logic, 2.95 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $PACKER_GND_NET_$glb_clk' -> 'posedge clk$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:   clk-to-q  0.10  0.10 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_DSP.O_0
+Info:    routing  3.93  4.03 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O[1] (25,5) -> (14,5)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_SB_LUT4_I1_LC.I1
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.68  4.71 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  4.71 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_8[3] (14,5) -> (14,5)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_8_SB_DFFER_Q_D_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  4.99 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_8_SB_DFFER_Q_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  4.99 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_9[3] (14,5) -> (14,5)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_9_SB_DFFER_Q_D_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  5.26 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_9_SB_DFFER_Q_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  5.26 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_10[3] (14,5) -> (14,5)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_10_SB_DFFER_Q_D_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  5.54 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_10_SB_DFFER_Q_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  5.54 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_11[3] (14,5) -> (14,5)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_11_SB_DFFER_Q_D_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  5.82 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_11_SB_DFFER_Q_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  5.82 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_12[3] (14,5) -> (14,5)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_12_SB_DFFER_Q_D_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  6.10 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_12_SB_DFFER_Q_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  6.10 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_12_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_CARRY_CI_CO (14,5) -> (14,5)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_13_SB_DFFER_Q_D_SB_LUT4_O_I2_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  6.38 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_13_SB_DFFER_Q_D_SB_LUT4_O_I2_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  6.38 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_14[3] (14,5) -> (14,5)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_14_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  6.65 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_14_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.56  7.21 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_15[3] (14,5) -> (14,6)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_15_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  7.49 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_15_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  7.49 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_15_SB_CARRY_I0_CO (14,6) -> (14,6)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_7_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  7.77 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_7_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  7.77 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_6[3] (14,6) -> (14,6)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_6_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  8.04 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_6_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  8.04 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_5[3] (14,6) -> (14,6)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_5_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  8.32 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_5_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  8.32 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_4[3] (14,6) -> (14,6)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_4_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  8.60 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_4_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  8.60 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_3[3] (14,6) -> (14,6)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_3_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  8.88 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_3_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  8.88 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_2[3] (14,6) -> (14,6)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_2_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  9.16 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_2_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  9.16 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_1[3] (14,6) -> (14,6)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_1_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  9.43 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_1_SB_LUT4_I1_LC.COUT
+Info:    routing  0.56  9.99 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_12[3] (14,6) -> (14,7)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_12_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  10.27 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_12_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  10.27 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_11[3] (14,7) -> (14,7)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_11_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  10.55 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_11_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  10.55 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_10[3] (14,7) -> (14,7)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_10_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  10.82 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_10_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  10.82 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_10_SB_CARRY_I0_CO (14,7) -> (14,7)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_9_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  11.10 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_9_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  11.10 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_8[3] (14,7) -> (14,7)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_8_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  11.38 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_8_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  11.38 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_7[3] (14,7) -> (14,7)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_7_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  11.66 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_7_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  11.66 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_6[3] (14,7) -> (14,7)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_6_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  11.94 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_6_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  11.94 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_5[3] (14,7) -> (14,7)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_5_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  12.21 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_5_SB_LUT4_I1_LC.COUT
+Info:    routing  0.56  12.77 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_4[3] (14,7) -> (14,8)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_4_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  13.05 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_4_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  13.05 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_3[3] (14,8) -> (14,8)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_3_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  13.33 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_3_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  13.33 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_2[3] (14,8) -> (14,8)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_2_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  13.60 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_2_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  13.60 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_1[3] (14,8) -> (14,8)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_1_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  13.88 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_1_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  13.88 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O[3] (14,8) -> (14,8)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_LUT4_I1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  14.16 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_LUT4_I1_LC.COUT
+Info:    routing  0.00  14.16 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_13[3] (14,8) -> (14,8)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  14.44 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  14.44 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_14[3] (14,8) -> (14,8)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  14.72 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  14.72 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_15[3] (14,8) -> (14,8)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  14.99 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.56  15.55 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_16[3] (14,8) -> (14,9)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  15.83 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  15.83 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_17[3] (14,9) -> (14,9)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  16.11 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  16.11 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_18[3] (14,9) -> (14,9)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  16.38 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  16.38 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_19[3] (14,9) -> (14,9)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  16.66 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  16.66 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_20[3] (14,9) -> (14,9)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  16.94 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  16.94 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_21[3] (14,9) -> (14,9)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  17.22 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  17.22 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_22[3] (14,9) -> (14,9)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  17.50 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  17.50 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_23[3] (14,9) -> (14,9)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  17.77 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.56  18.33 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_24[3] (14,9) -> (14,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  18.61 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  18.61 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_25[3] (14,10) -> (14,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  18.89 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  18.89 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_26[3] (14,10) -> (14,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  19.16 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  19.16 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_27[3] (14,10) -> (14,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  19.44 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  19.44 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_28[3] (14,10) -> (14,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  19.72 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  19.72 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_29[3] (14,10) -> (14,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  20.00 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  20.00 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_30[3] (14,10) -> (14,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  20.28 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  20.28 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_31[3] (14,10) -> (14,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  20.55 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  1.22  21.77 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (14,10) -> (14,11)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               rtl/ann_v2_core.sv:110.26-110.34
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  22.65 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.O
+Info:    routing  2.95  25.60 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O[2] (14,11) -> (16,12)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  26.47 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_LC.O
+Info:    routing  1.76  28.23 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_O[2] (16,12) -> (16,12)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I2_SB_DFFER_Q_D_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      setup  0.82  29.06 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_O_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I2_SB_DFFER_Q_D_SB_LUT4_O_LC.I3
+Info: 16.41 ns logic, 12.64 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source link.outgoing_SB_DFFESR_Q_7_D_SB_LUT4_O_LC.O
+Info:    routing  2.95  4.34 Net link.outgoing[0] (18,16) -> (18,14)
+Info:                          Sink link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_I3_SB_LUT4_O_LC.I0
+Info:                          Defined in:
+Info:                               rtl/spi_byte_link.sv:17.15-17.23
+Info:      logic  1.28  5.63 Source link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_I3_SB_LUT4_O_LC.O
+Info:    routing  2.30  7.93 Net link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_I3[1] (18,14) -> (20,14)
+Info:                          Sink link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_LC.I2
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  9.14 Source link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_LC.O
+Info:    routing  1.76  10.90 Net link.outgoing_valid_SB_LUT4_I0_O[2] (20,14) -> (21,14)
+Info:                          Sink spi_miso_$_TBUF__Y_A_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  12.10 Source spi_miso_$_TBUF__Y_A_SB_LUT4_O_LC.O
+Info:    routing  4.90  17.00 Net spi_miso_$_TBUF__Y_A (21,14) -> (23,0)
+Info:                          Sink spi_miso$sb_io.D_OUT_0
+Info: 5.08 ns logic, 11.91 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> 'posedge $PACKER_GND_NET_$glb_clk':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source stream.core.weight_lo.0.0_RADDR_3_SB_LUT4_O_I1_SB_LUT4_I3_LC.O
+Info:    routing  2.85  4.24 Net link.rx_error_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I0_O_SB_LUT4_O_1_I3_SB_LUT4_O_I1_SB_DFFER_D_Q_SB_DFF_D_Q[3] (21,7) -> (16,7)
+Info:                          Sink stream.core.weight_lo.0.0_RADDR_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_DFFER_D_Q_SB_LUT4_I3_1_O_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.23  5.47 Source stream.core.weight_lo.0.0_RADDR_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_DFFER_D_Q_SB_LUT4_I3_1_O_SB_LUT4_O_LC.O
+Info:    routing  3.93  9.40 Net link.outgoing_SB_DFFESR_Q_2_D_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I0_SB_LUT4_I0_O_SB_LUT4_O_I3[1] (16,7) -> (5,7)
+Info:                          Sink link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  10.27 Source link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  12.04 Net link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O[3] (5,7) -> (5,8)
+Info:                          Sink link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  12.91 Source link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I3_LC.O
+Info:    routing  1.76  14.67 Net link.outgoing_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I3_O[2] (5,8) -> (5,9)
+Info:                          Sink link.outgoing_SB_DFFESR_Q_2_D_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I0_SB_LUT4_I0_O_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  15.55 Source link.outgoing_SB_DFFESR_Q_2_D_SB_LUT4_O_I3_SB_LUT4_O_2_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I0_SB_LUT4_I0_O_SB_LUT4_O_1_LC.O
+Info:    routing  4.90  20.44 Net link.outgoing_SB_DFFESR_Q_1_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O[3] (5,9) -> (8,22)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_A_SB_LUT4_O_I3_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  21.32 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_A_SB_LUT4_O_I3_SB_LUT4_O_1_LC.O
+Info:    routing  5.33  26.65 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_A_SB_LUT4_O_I3[3] (8,22) -> (18,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_A_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  27.52 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_A_SB_LUT4_O_LC.O
+Info:    routing  3.49  31.02 Net stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_A (18,10) -> (25,10)
+Info:                          Sink stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_DSP.A_0
+Info:      setup  0.10  31.12 Source stream.core.token.0.3_RDATA_1_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_MAC16_A_O_16_SB_MAC16_D_DSP.A_0
+Info: 7.09 ns logic, 24.03 ns routing
+
+Info: Max frequency for clock '$PACKER_GND_NET_$glb_clk': 313.28 MHz (PASS at 12.00 MHz)
+Info: Max frequency for clock    'clk$SB_IO_IN_$glb_clk': 18.14 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                          -> <async>                         : 4.73 ns
+Info: Max delay <async>                          -> posedge clk$SB_IO_IN_$glb_clk   : 4.19 ns
+Info: Max delay posedge $PACKER_GND_NET_$glb_clk -> posedge clk$SB_IO_IN_$glb_clk   : 29.06 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk    -> <async>                         : 17.00 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk    -> posedge $PACKER_GND_NET_$glb_clk: 31.12 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 21 endpoint(s)
+Info:          + represents [1,21) endpoint(s)
+Info: [ 28215,  30841) |+
+Info: [ 30841,  33467) |****+
+Info: [ 33467,  36093) |*******+
+Info: [ 36093,  38719) |********+
+Info: [ 38719,  41345) |******+
+Info: [ 41345,  43971) |****+
+Info: [ 43971,  46597) |***+
+Info: [ 46597,  49223) |*+
+Info: [ 49223,  51849) | 
+Info: [ 51849,  54475) |+
+Info: [ 54475,  57101) |*+
+Info: [ 57101,  59727) |***+
+Info: [ 59727,  62353) |****+
+Info: [ 62353,  64979) |************+
+Info: [ 64979,  67605) |****************************+
+Info: [ 67605,  70231) |************+
+Info: [ 70231,  72857) |**********+
+Info: [ 72857,  75483) |************************************************************ 
+Info: [ 75483,  78109) |************+
+Info: [ 78109,  80735) |************+
+
+Info: Program finished normally.

@@ -1,0 +1,2878 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.70+176 (git sha1 365bb887b, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Running command `
+    read_verilog -I. -sv rtl/spi_byte_link.sv rtl/flash_byte.sv rtl/flash_operation.sv rtl/top_load_flash.sv
+    synth_ice40 -top top_load_flash -dsp -json build/top_load_flash.json
+    check -assert
+    stat
+' --
+
+1. Executing Verilog-2005 frontend: rtl/spi_byte_link.sv
+Parsing SystemVerilog input from `rtl/spi_byte_link.sv' to AST representation.
+Generating RTLIL representation for module `\spi_byte_link'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/flash_byte.sv
+Parsing SystemVerilog input from `rtl/flash_byte.sv' to AST representation.
+Generating RTLIL representation for module `\flash_byte'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/flash_operation.sv
+Parsing SystemVerilog input from `rtl/flash_operation.sv' to AST representation.
+Generating RTLIL representation for module `\flash_operation'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: rtl/top_load_flash.sv
+Parsing SystemVerilog input from `rtl/top_load_flash.sv' to AST representation.
+rtl/top_load_flash.sv:23: Warning: Yosys has only limited support for tri-state logic at the moment.
+rtl/top_load_flash.sv:24: Warning: Yosys has only limited support for tri-state logic at the moment.
+rtl/top_load_flash.sv:25: Warning: Yosys has only limited support for tri-state logic at the moment.
+rtl/top_load_flash.sv:26: Warning: Yosys has only limited support for tri-state logic at the moment.
+Generating RTLIL representation for module `\top_load_flash'.
+Successfully finished Verilog frontend.
+
+5. Executing SYNTH_ICE40 pass.
+
+5.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v' to AST representation.
+Generating RTLIL representation for module `\SB_IO'.
+Generating RTLIL representation for module `\SB_GB_IO'.
+Generating RTLIL representation for module `\SB_GB'.
+Generating RTLIL representation for module `\SB_LUT4'.
+Generating RTLIL representation for module `\SB_CARRY'.
+Generating RTLIL representation for module `\SB_DFF'.
+Generating RTLIL representation for module `\SB_DFFE'.
+Generating RTLIL representation for module `\SB_DFFSR'.
+Generating RTLIL representation for module `\SB_DFFR'.
+Generating RTLIL representation for module `\SB_DFFSS'.
+Generating RTLIL representation for module `\SB_DFFS'.
+Generating RTLIL representation for module `\SB_DFFESR'.
+Generating RTLIL representation for module `\SB_DFFER'.
+Generating RTLIL representation for module `\SB_DFFESS'.
+Generating RTLIL representation for module `\SB_DFFES'.
+Generating RTLIL representation for module `\SB_DFFN'.
+Generating RTLIL representation for module `\SB_DFFNE'.
+Generating RTLIL representation for module `\SB_DFFNSR'.
+Generating RTLIL representation for module `\SB_DFFNR'.
+Generating RTLIL representation for module `\SB_DFFNSS'.
+Generating RTLIL representation for module `\SB_DFFNS'.
+Generating RTLIL representation for module `\SB_DFFNESR'.
+Generating RTLIL representation for module `\SB_DFFNER'.
+Generating RTLIL representation for module `\SB_DFFNESS'.
+Generating RTLIL representation for module `\SB_DFFNES'.
+Generating RTLIL representation for module `\SB_RAM40_4K'.
+Generating RTLIL representation for module `\SB_RAM40_4KNR'.
+Generating RTLIL representation for module `\SB_RAM40_4KNW'.
+Generating RTLIL representation for module `\SB_RAM40_4KNRNW'.
+Generating RTLIL representation for module `\ICESTORM_LC'.
+Generating RTLIL representation for module `\SB_PLL40_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2F_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_2F_PAD'.
+Generating RTLIL representation for module `\SB_WARMBOOT'.
+Generating RTLIL representation for module `\SB_SPRAM256KA'.
+Generating RTLIL representation for module `\SB_HFOSC'.
+Generating RTLIL representation for module `\SB_LFOSC'.
+Generating RTLIL representation for module `\SB_RGBA_DRV'.
+Generating RTLIL representation for module `\SB_LED_DRV_CUR'.
+Generating RTLIL representation for module `\SB_RGB_DRV'.
+Generating RTLIL representation for module `\SB_I2C'.
+Generating RTLIL representation for module `\SB_SPI'.
+Generating RTLIL representation for module `\SB_LEDDA_IP'.
+Generating RTLIL representation for module `\SB_FILTER_50NS'.
+Generating RTLIL representation for module `\SB_IO_I3C'.
+Generating RTLIL representation for module `\SB_IO_OD'.
+Generating RTLIL representation for module `\SB_MAC16'.
+Generating RTLIL representation for module `\ICESTORM_RAM'.
+Successfully finished Verilog frontend.
+
+5.2. Executing HIERARCHY pass (managing design hierarchy).
+
+5.2.1. Analyzing design hierarchy..
+Top module:  \top_load_flash
+Used module:     \flash_operation
+Used module:         \flash_byte
+Used module:     \spi_byte_link
+Parameter \HANDOFF_CYCLES = 12000
+Parameter \TIMEOUT_CYCLES = 1200000
+
+5.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\flash_operation'.
+Parameter \HANDOFF_CYCLES = 12000
+Parameter \TIMEOUT_CYCLES = 1200000
+Generating RTLIL representation for module `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation'.
+Reprocessing module top_load_flash because instantiated module $paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation has become available.
+Generating RTLIL representation for module `\top_load_flash'.
+
+5.2.3. Analyzing design hierarchy..
+Top module:  \top_load_flash
+Used module:     \flash_operation
+Used module:         \flash_byte
+Used module:     \spi_byte_link
+Parameter \HANDOFF_CYCLES = 12000
+Parameter \TIMEOUT_CYCLES = 1200000
+Found cached RTLIL representation for module `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation'.
+
+5.2.4. Analyzing design hierarchy..
+Top module:  \top_load_flash
+Used module:     $paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation
+Used module:         \flash_byte
+Used module:     \spi_byte_link
+
+5.2.5. Analyzing design hierarchy..
+Top module:  \top_load_flash
+Used module:     $paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation
+Used module:         \flash_byte
+Used module:     \spi_byte_link
+Removing unused module `\flash_operation'.
+Removed 1 unused modules.
+
+5.3. Executing PROC pass (convert processes to netlists).
+
+5.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed 1 dead cases from process $rtl/flash_operation.sv:66$proc$552 in module $paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.
+Marked 11 switch rules as full_case in process $rtl/flash_operation.sv:66$proc$552 in module $paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.
+Marked 5 switch rules as full_case in process $rtl/flash_operation.sv:37$proc$546 in module $paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.
+Marked 8 switch rules as full_case in process $rtl/top_load_flash.sv:72$proc$628 in module top_load_flash.
+Marked 1 switch rules as full_case in process $rtl/top_load_flash.sv:56$proc$626 in module top_load_flash.
+Marked 2 switch rules as full_case in process $rtl/top_load_flash.sv:51$proc$608 in module top_load_flash.
+Marked 4 switch rules as full_case in process $rtl/flash_byte.sv:13$proc$20 in module flash_byte.
+Marked 2 switch rules as full_case in process $rtl/spi_byte_link.sv:35$proc$11 in module spi_byte_link.
+Marked 1 switch rules as full_case in process $rtl/spi_byte_link.sv:25$proc$10 in module spi_byte_link.
+Removed a total of 1 dead cases.
+
+5.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 3 redundant assignments.
+Promoted 15 assignments to connections.
+
+5.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\top_load_flash.$rtl/top_load_flash.sv:14$proc$648'.
+  Set init value: \selected = 2'00
+Found init rule in `\top_load_flash.$rtl/top_load_flash.sv:8$proc$647'.
+  Set init value: \startup = 8'00000000
+
+5.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~64 debug messages>
+
+5.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+     1/28: $6\next_command$func$rtl/flash_operation.sv:109$538.next_op[2:0]$585
+     2/28: $7\next_command$func$rtl/flash_operation.sv:94$530.next_op[2:0]$576
+     3/28: $0\jedec_id[23:0] [15:8]
+     4/28: $0\jedec_id[23:0] [7:0]
+     5/28: $0\jedec_id[23:0] [23:16]
+     6/28: $5\next_command$func$rtl/flash_operation.sv:94$530.next_op[2:0]$572
+     7/28: $5\next_command$func$rtl/flash_operation.sv:109$538.next_op[2:0]$573
+     8/28: $4\next_command$func$rtl/flash_operation.sv:109$538.next_op[2:0]$570
+     9/28: $4\next_command$func$rtl/flash_operation.sv:94$530.next_op[2:0]$569
+    10/28: $3\next_command$func$rtl/flash_operation.sv:109$538.next_op[2:0]$565
+    11/28: $3\next_command$func$rtl/flash_operation.sv:94$530.next_op[2:0]$564
+    12/28: $2\next_command$func$rtl/flash_operation.sv:109$538.next_op[2:0]$563
+    13/28: $2\next_command$func$rtl/flash_operation.sv:94$530.next_op[2:0]$562
+    14/28: $1\next_command$func$rtl/flash_operation.sv:109$538.next_op[2:0]$556
+    15/28: $1\next_command$func$rtl/flash_operation.sv:94$530.next_op[2:0]$555
+    16/28: $0\read_valid[0:0]
+    17/28: $0\done[0:0]
+    18/28: $0\gap_count[6:0]
+    19/28: $0\timer[23:0]
+    20/28: $0\idx[5:0]
+    21/28: $0\operation[2:0]
+    22/28: $0\state[3:0]
+    23/28: $6\next_command$func$rtl/flash_operation.sv:94$530.next_op[2:0]$574
+    24/28: $0\status[7:0]
+    25/28: $0\owns_bus[0:0]
+    26/28: $0\read_index[4:0]
+    27/28: $0\read_byte[7:0]
+    28/28: $0\cs_n[0:0]
+Creating decoders for process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:37$proc$546'.
+     1/5: $5\tx[7:0]
+     2/5: $4\tx[7:0]
+     3/5: $3\tx[7:0]
+     4/5: $2\tx[7:0]
+     5/5: $1\tx[7:0]
+Creating decoders for process `\top_load_flash.$rtl/top_load_flash.sv:14$proc$648'.
+Creating decoders for process `\top_load_flash.$rtl/top_load_flash.sv:8$proc$647'.
+Creating decoders for process `\top_load_flash.$rtl/top_load_flash.sv:72$proc$628'.
+     1/6: $0\go[0:0]
+     2/6: $0\result[7:0]
+     3/6: $0\writing[0:0]
+     4/6: $0\state[3:0]
+     5/6: $0\page[3:0]
+     6/6: $0\index[4:0]
+Creating decoders for process `\top_load_flash.$rtl/top_load_flash.sv:56$proc$626'.
+     1/2: $1\host_tx[7:0]
+     2/2: $1\host_tx_valid[0:0]
+Creating decoders for process `\top_load_flash.$rtl/top_load_flash.sv:51$proc$608'.
+     1/9: $2$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$625
+     2/9: $2$memwr$\data$rtl/top_load_flash.sv:53$591_DATA[7:0]$624
+     3/9: $2$memwr$\data$rtl/top_load_flash.sv:53$591_ADDR[4:0]$623
+     4/9: $1$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$617
+     5/9: $1$memwr$\data$rtl/top_load_flash.sv:52$590_DATA[7:0]$616
+     6/9: $1$memwr$\data$rtl/top_load_flash.sv:52$590_ADDR[4:0]$615
+     7/9: $1$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$620
+     8/9: $1$memwr$\data$rtl/top_load_flash.sv:53$591_DATA[7:0]$619
+     9/9: $1$memwr$\data$rtl/top_load_flash.sv:53$591_ADDR[4:0]$618
+Creating decoders for process `\top_load_flash.$rtl/top_load_flash.sv:15$proc$594'.
+Creating decoders for process `\top_load_flash.$rtl/top_load_flash.sv:9$proc$592'.
+Creating decoders for process `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+     1/8: $0\done[0:0]
+     2/8: $0\divider[1:0]
+     3/8: $0\bit_index[2:0]
+     4/8: $0\shifter[7:0]
+     5/8: $0\rx[7:0]
+     6/8: $0\busy[0:0]
+     7/8: $0\mosi[0:0]
+     8/8: $0\sck[0:0]
+Creating decoders for process `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+     1/8: $0\tx_ready[0:0]
+     2/8: $0\rx_error[0:0]
+     3/8: $0\rx_valid[0:0]
+     4/8: $0\outgoing_valid[0:0]
+     5/8: $0\outgoing[7:0]
+     6/8: $0\incoming[14:0]
+     7/8: $0\index[3:0]
+     8/8: $0\rx_data[7:0]
+Creating decoders for process `\spi_byte_link.$rtl/spi_byte_link.sv:25$proc$10'.
+     1/3: $0\cs_n[1:0]
+     2/3: $0\mosi[1:0]
+     3/3: $0\sck[2:0]
+
+5.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\tx' from process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:37$proc$546'.
+No latch inferred for signal `\top_load_flash.\host_tx' from process `\top_load_flash.$rtl/top_load_flash.sv:56$proc$626'.
+No latch inferred for signal `\top_load_flash.\host_tx_valid' from process `\top_load_flash.$rtl/top_load_flash.sv:56$proc$626'.
+
+5.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\cs_n' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1819' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\done' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1820' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\read_byte' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1821' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\read_valid' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1822' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\read_index' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1823' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\owns_bus' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1824' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\status' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1825' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\jedec_id' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1826' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\state' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1827' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\operation' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1828' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\idx' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1829' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\timer' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1830' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\gap_count' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1831' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\next_command$func$rtl/flash_operation.sv:94$530.next_op' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1832' with positive edge clock.
+Creating register for signal `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.\next_command$func$rtl/flash_operation.sv:109$538.next_op' using process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+  created $dff cell `$procdff$1833' with positive edge clock.
+Creating register for signal `\top_load_flash.\index' using process `\top_load_flash.$rtl/top_load_flash.sv:72$proc$628'.
+  created $dff cell `$procdff$1834' with positive edge clock.
+Creating register for signal `\top_load_flash.\go' using process `\top_load_flash.$rtl/top_load_flash.sv:72$proc$628'.
+  created $dff cell `$procdff$1835' with positive edge clock.
+Creating register for signal `\top_load_flash.\page' using process `\top_load_flash.$rtl/top_load_flash.sv:72$proc$628'.
+  created $dff cell `$procdff$1836' with positive edge clock.
+Creating register for signal `\top_load_flash.\state' using process `\top_load_flash.$rtl/top_load_flash.sv:72$proc$628'.
+  created $dff cell `$procdff$1837' with positive edge clock.
+Creating register for signal `\top_load_flash.\writing' using process `\top_load_flash.$rtl/top_load_flash.sv:72$proc$628'.
+  created $dff cell `$procdff$1838' with positive edge clock.
+Creating register for signal `\top_load_flash.\result' using process `\top_load_flash.$rtl/top_load_flash.sv:72$proc$628'.
+  created $dff cell `$procdff$1839' with positive edge clock.
+Creating register for signal `\top_load_flash.$memwr$\data$rtl/top_load_flash.sv:52$590_ADDR' using process `\top_load_flash.$rtl/top_load_flash.sv:51$proc$608'.
+  created $dff cell `$procdff$1840' with positive edge clock.
+Creating register for signal `\top_load_flash.$memwr$\data$rtl/top_load_flash.sv:52$590_DATA' using process `\top_load_flash.$rtl/top_load_flash.sv:51$proc$608'.
+  created $dff cell `$procdff$1841' with positive edge clock.
+Creating register for signal `\top_load_flash.$memwr$\data$rtl/top_load_flash.sv:52$590_EN' using process `\top_load_flash.$rtl/top_load_flash.sv:51$proc$608'.
+  created $dff cell `$procdff$1842' with positive edge clock.
+Creating register for signal `\top_load_flash.$memwr$\data$rtl/top_load_flash.sv:53$591_ADDR' using process `\top_load_flash.$rtl/top_load_flash.sv:51$proc$608'.
+  created $dff cell `$procdff$1843' with positive edge clock.
+Creating register for signal `\top_load_flash.$memwr$\data$rtl/top_load_flash.sv:53$591_DATA' using process `\top_load_flash.$rtl/top_load_flash.sv:51$proc$608'.
+  created $dff cell `$procdff$1844' with positive edge clock.
+Creating register for signal `\top_load_flash.$memwr$\data$rtl/top_load_flash.sv:53$591_EN' using process `\top_load_flash.$rtl/top_load_flash.sv:51$proc$608'.
+  created $dff cell `$procdff$1845' with positive edge clock.
+Creating register for signal `\top_load_flash.\selected' using process `\top_load_flash.$rtl/top_load_flash.sv:15$proc$594'.
+  created $dff cell `$procdff$1846' with positive edge clock.
+Creating register for signal `\top_load_flash.\startup' using process `\top_load_flash.$rtl/top_load_flash.sv:9$proc$592'.
+  created $dff cell `$procdff$1847' with positive edge clock.
+Creating register for signal `\flash_byte.\sck' using process `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+  created $dff cell `$procdff$1848' with positive edge clock.
+Creating register for signal `\flash_byte.\mosi' using process `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+  created $dff cell `$procdff$1849' with positive edge clock.
+Creating register for signal `\flash_byte.\busy' using process `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+  created $dff cell `$procdff$1850' with positive edge clock.
+Creating register for signal `\flash_byte.\done' using process `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+  created $dff cell `$procdff$1851' with positive edge clock.
+Creating register for signal `\flash_byte.\rx' using process `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+  created $dff cell `$procdff$1852' with positive edge clock.
+Creating register for signal `\flash_byte.\shifter' using process `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+  created $dff cell `$procdff$1853' with positive edge clock.
+Creating register for signal `\flash_byte.\bit_index' using process `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+  created $dff cell `$procdff$1854' with positive edge clock.
+Creating register for signal `\flash_byte.\divider' using process `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+  created $dff cell `$procdff$1855' with positive edge clock.
+Creating register for signal `\spi_byte_link.\rx_data' using process `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+  created $dff cell `$procdff$1856' with positive edge clock.
+Creating register for signal `\spi_byte_link.\rx_valid' using process `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+  created $dff cell `$procdff$1857' with positive edge clock.
+Creating register for signal `\spi_byte_link.\rx_error' using process `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+  created $dff cell `$procdff$1858' with positive edge clock.
+Creating register for signal `\spi_byte_link.\tx_ready' using process `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+  created $dff cell `$procdff$1859' with positive edge clock.
+Creating register for signal `\spi_byte_link.\index' using process `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+  created $dff cell `$procdff$1860' with positive edge clock.
+Creating register for signal `\spi_byte_link.\incoming' using process `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+  created $dff cell `$procdff$1861' with positive edge clock.
+Creating register for signal `\spi_byte_link.\outgoing' using process `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+  created $dff cell `$procdff$1862' with positive edge clock.
+Creating register for signal `\spi_byte_link.\outgoing_valid' using process `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+  created $dff cell `$procdff$1863' with positive edge clock.
+Creating register for signal `\spi_byte_link.\sck' using process `\spi_byte_link.$rtl/spi_byte_link.sv:25$proc$10'.
+  created $dff cell `$procdff$1864' with positive edge clock.
+Creating register for signal `\spi_byte_link.\mosi' using process `\spi_byte_link.$rtl/spi_byte_link.sv:25$proc$10'.
+  created $dff cell `$procdff$1865' with positive edge clock.
+Creating register for signal `\spi_byte_link.\cs_n' using process `\spi_byte_link.$rtl/spi_byte_link.sv:25$proc$10'.
+  created $dff cell `$procdff$1866' with positive edge clock.
+
+5.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 20 empty switches in `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+Removing empty process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:66$proc$552'.
+Found and cleaned up 5 empty switches in `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:37$proc$546'.
+Removing empty process `$paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.$rtl/flash_operation.sv:37$proc$546'.
+Removing empty process `top_load_flash.$rtl/top_load_flash.sv:14$proc$648'.
+Removing empty process `top_load_flash.$rtl/top_load_flash.sv:8$proc$647'.
+Found and cleaned up 22 empty switches in `\top_load_flash.$rtl/top_load_flash.sv:72$proc$628'.
+Removing empty process `top_load_flash.$rtl/top_load_flash.sv:72$proc$628'.
+Found and cleaned up 1 empty switch in `\top_load_flash.$rtl/top_load_flash.sv:56$proc$626'.
+Removing empty process `top_load_flash.$rtl/top_load_flash.sv:56$proc$626'.
+Found and cleaned up 2 empty switches in `\top_load_flash.$rtl/top_load_flash.sv:51$proc$608'.
+Removing empty process `top_load_flash.$rtl/top_load_flash.sv:51$proc$608'.
+Removing empty process `top_load_flash.$rtl/top_load_flash.sv:15$proc$594'.
+Removing empty process `top_load_flash.$rtl/top_load_flash.sv:9$proc$592'.
+Found and cleaned up 6 empty switches in `\flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+Removing empty process `flash_byte.$rtl/flash_byte.sv:13$proc$20'.
+Found and cleaned up 7 empty switches in `\spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+Removing empty process `spi_byte_link.$rtl/spi_byte_link.sv:35$proc$11'.
+Found and cleaned up 1 empty switch in `\spi_byte_link.$rtl/spi_byte_link.sv:25$proc$10'.
+Removing empty process `spi_byte_link.$rtl/spi_byte_link.sv:25$proc$10'.
+Cleaned up 64 empty switches.
+
+5.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.
+<suppressed ~34 debug messages>
+Optimizing module top_load_flash.
+<suppressed ~4 debug messages>
+Optimizing module flash_byte.
+<suppressed ~14 debug messages>
+Optimizing module spi_byte_link.
+<suppressed ~2 debug messages>
+
+5.4. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation...
+Checking module top_load_flash...
+Checking module flash_byte...
+Checking module spi_byte_link...
+Found and reported 0 problems.
+
+5.5. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod$01c6b749edae825bf18538326043e42db58652f6\flash_operation.
+Deleting now unused module flash_byte.
+Deleting now unused module spi_byte_link.
+<suppressed ~3 debug messages>
+
+5.6. Executing TRIBUF pass.
+
+5.7. Executing DEMINOUT pass (demote inout ports to input or output).
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~28 debug messages>
+
+5.9. Executing CHECK pass (checking for obvious problems).
+Checking module top_load_flash...
+Found and reported 0 problems.
+
+5.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 89 unused cells and 471 unused wires.
+<suppressed ~92 debug messages>
+
+5.11. Executing OPT pass (performing simple optimizations).
+
+5.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 625 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 459 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 455 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~510 debug messages>
+Removed a total of 170 cells.
+
+5.11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $flatten\operation.\engine.$procmux$1713: \operation.engine.busy -> 1'1
+      Replacing known input bits on port A of cell $flatten\operation.\engine.$procmux$1711: \operation.engine.busy -> 1'1
+      Replacing known input bits on port A of cell $flatten\operation.\engine.$procmux$1708: \operation.engine.busy -> 1'1
+      Replacing known input bits on port A of cell $flatten\operation.\engine.$procmux$1716: \operation.engine.busy -> 1'0
+  Analyzing evaluation results.
+    dead port 1/5 on $pmux $flatten\operation.$procmux$1355.
+    dead port 2/5 on $pmux $flatten\operation.$procmux$1355.
+    dead port 3/5 on $pmux $flatten\operation.$procmux$1355.
+    dead port 4/5 on $pmux $flatten\operation.$procmux$1355.
+    dead port 1/5 on $pmux $flatten\operation.$procmux$1361.
+    dead port 2/5 on $pmux $flatten\operation.$procmux$1361.
+    dead port 3/5 on $pmux $flatten\operation.$procmux$1361.
+    dead port 4/5 on $pmux $flatten\operation.$procmux$1361.
+    dead port 1/5 on $pmux $flatten\operation.$procmux$1373.
+    dead port 2/5 on $pmux $flatten\operation.$procmux$1373.
+    dead port 3/5 on $pmux $flatten\operation.$procmux$1373.
+    dead port 4/5 on $pmux $flatten\operation.$procmux$1373.
+    dead port 2/2 on $mux $flatten\operation.$procmux$1382.
+    dead port 2/2 on $mux $flatten\operation.$procmux$1391.
+    dead port 1/2 on $mux $procmux$1622.
+    dead port 1/2 on $mux $procmux$1616.
+    dead port 1/2 on $mux $procmux$1610.
+Removed 17 multiplexer ports.
+<suppressed ~386 debug messages>
+
+5.11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1211: { $flatten\operation.$procmux$712_CMP $auto$opt_reduce.cc:137:opt_pmux$1873 }
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$925: { $flatten\operation.$procmux$712_CMP $auto$opt_reduce.cc:137:opt_pmux$1875 }
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1253: { $flatten\operation.$procmux$712_CMP $auto$opt_reduce.cc:137:opt_pmux$1877 $flatten\operation.$procmux$930_CMP }
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$944: { $flatten\operation.$procmux$945_CMP $flatten\operation.$procmux$948_CMP $flatten\operation.$procmux$909_CMP $auto$opt_reduce.cc:137:opt_pmux$1879 $flatten\operation.$procmux$915_CMP $flatten\operation.$procmux$735_CMP }
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1306: { $flatten\operation.$procmux$885_CMP $flatten\operation.$procmux$945_CMP $flatten\operation.$procmux$948_CMP $flatten\operation.$procmux$909_CMP $auto$opt_reduce.cc:137:opt_pmux$1881 $flatten\operation.$procmux$915_CMP $flatten\operation.$procmux$735_CMP }
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1338: { $flatten\operation.$procmux$712_CMP $auto$opt_reduce.cc:137:opt_pmux$1883 $flatten\operation.$procmux$929_CMP }
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1010: { $flatten\operation.$procmux$945_CMP $flatten\operation.$procmux$948_CMP $flatten\operation.$procmux$909_CMP $auto$opt_reduce.cc:137:opt_pmux$1885 $flatten\operation.$procmux$915_CMP $flatten\operation.$procmux$735_CMP }
+    Consolidated identical input bits for $mux cell $procmux$1625:
+      Old ports: A=8'00000000, B=8'11111111, Y=$0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611
+      New ports: A=1'0, B=1'1, Y=$0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611 [0]
+      New connections: $0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611 [7:1] = { $0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611 [0] $0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611 [0] $0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611 [0] $0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611 [0] $0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611 [0] $0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611 [0] $0$memwr$\data$rtl/top_load_flash.sv:52$590_EN[7:0]$611 [0] }
+    Consolidated identical input bits for $mux cell $procmux$1607:
+      Old ports: A=8'00000000, B=8'11111111, Y=$procmux$1607_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$1607_Y [0]
+      New connections: $procmux$1607_Y [7:1] = { $procmux$1607_Y [0] $procmux$1607_Y [0] $procmux$1607_Y [0] $procmux$1607_Y [0] $procmux$1607_Y [0] $procmux$1607_Y [0] $procmux$1607_Y [0] }
+    New ctrl vector for $pmux cell $procmux$1596: $auto$opt_reduce.cc:137:opt_pmux$1887
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1104: { $flatten\operation.$procmux$885_CMP $flatten\operation.$procmux$945_CMP $flatten\operation.$procmux$948_CMP $flatten\operation.$procmux$909_CMP $auto$opt_reduce.cc:137:opt_pmux$1889 $flatten\operation.$procmux$915_CMP $flatten\operation.$procmux$735_CMP }
+  Optimizing cells in module \top_load_flash.
+    Consolidated identical input bits for $mux cell $procmux$1634:
+      Old ports: A=$2$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$625, B=8'00000000, Y=$0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614
+      New ports: A=$procmux$1607_Y [0], B=1'0, Y=$0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [0]
+      New connections: $0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [7:1] = { $0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [0] $0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [0] $0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [0] $0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [0] $0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [0] $0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [0] $0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [0] }
+  Optimizing cells in module \top_load_flash.
+Performed a total of 12 changes.
+
+5.11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 456 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 444 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~36 debug messages>
+Removed a total of 12 cells.
+
+5.11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 0 unused cells and 185 unused wires.
+<suppressed ~1 debug messages>
+
+5.11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~382 debug messages>
+
+5.11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1306: { $flatten\operation.$procmux$1037_CMP $flatten\operation.$procmux$1030_CMP $auto$opt_reduce.cc:137:opt_pmux$1879 $auto$opt_reduce.cc:137:opt_pmux$1891 $flatten\operation.$procmux$1014_CMP $flatten\operation.$procmux$1105_CMP }
+    New ctrl vector for $pmux cell $procmux$1469: { $auto$opt_reduce.cc:137:opt_pmux$1893 $procmux$1476_CMP $procmux$1479_CMP $procmux$1482_CMP $procmux$1485_CMP $procmux$1488_CMP $procmux$1491_CMP $procmux$1432_CMP $procmux$1414_CMP $procmux$1503_CMP $procmux$1509_CMP $procmux$1515_CMP $procmux$1459_CMP }
+  Optimizing cells in module \top_load_flash.
+Performed a total of 2 changes.
+
+5.11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 446 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 445 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+5.11.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+5.11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.11.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.11.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~376 debug messages>
+
+5.11.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+Performed a total of 0 changes.
+
+5.11.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 445 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.11.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.11.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.11.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.11.23. Finished fast OPT passes. (There is nothing left to do.)
+
+5.12. Executing FSM pass (extract and optimize FSM).
+
+5.12.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register top_load_flash.operation.operation.
+Not marking top_load_flash.operation.state as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Not marking top_load_flash.operation.status as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Found FSM state register top_load_flash.state.
+
+5.12.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\operation.operation' from module `\top_load_flash'.
+  found $dff cell for state register: $flatten\operation.$procdff$1828
+  root of input selection tree: $flatten\operation.$0\operation[2:0]
+  found reset state: 3'000 (guessed from mux tree)
+  found ctrl input: \startup [7]
+  found state code: 3'000
+  found ctrl input: $flatten\operation.$procmux$1000_CMP
+  found ctrl input: $flatten\operation.$procmux$1041_CMP
+  found ctrl input: $flatten\operation.$procmux$1044_CMP
+  found ctrl input: \operation.engine.done
+  found ctrl input: $flatten\operation.$procmux$1011_CMP
+  found ctrl input: $flatten\operation.$procmux$1014_CMP
+  found ctrl input: $flatten\operation.$procmux$1020_CMP
+  found ctrl input: $flatten\operation.$procmux$1021_CMP
+  found ctrl input: $flatten\operation.$procmux$1022_CMP
+  found ctrl input: $flatten\operation.$procmux$1030_CMP
+  found ctrl input: $flatten\operation.$procmux$1037_CMP
+  found ctrl input: $flatten\operation.$procmux$1009_CMP
+  found ctrl input: \operation.engine.rx [0]
+  found state code: 3'110
+  found state code: 3'101
+  found ctrl input: $flatten\operation.$procmux$1013_CMP
+  found ctrl input: $flatten\operation.$procmux$1017_CMP
+  found state code: 3'100
+  found state code: 3'011
+  found ctrl input: $flatten\operation.$procmux$1029_CMP
+  found ctrl input: $flatten\operation.$procmux$1027_CMP
+  found state code: 3'010
+  found ctrl input: $flatten\operation.$procmux$1036_CMP
+  found ctrl input: $flatten\operation.$procmux$1034_CMP
+  found ctrl input: \writing
+  found state code: 3'001
+  found ctrl input: $flatten\operation.$procmux$1043_CMP
+  found state code: 3'111
+  found ctrl output: $flatten\operation.$procmux$1022_CMP
+  found ctrl output: $flatten\operation.$procmux$1021_CMP
+  found ctrl output: $flatten\operation.$procmux$1014_CMP
+  found ctrl output: $flatten\operation.$procmux$1011_CMP
+  found ctrl output: $flatten\operation.$procmux$1030_CMP
+  found ctrl output: $flatten\operation.$procmux$1020_CMP
+  found ctrl output: $flatten\operation.$procmux$1105_CMP
+  found ctrl output: $flatten\operation.$procmux$1037_CMP
+  ctrl inputs: { $flatten\operation.$procmux$1000_CMP $flatten\operation.$procmux$1009_CMP $flatten\operation.$procmux$1013_CMP $flatten\operation.$procmux$1017_CMP $flatten\operation.$procmux$1027_CMP $flatten\operation.$procmux$1029_CMP $flatten\operation.$procmux$1034_CMP $flatten\operation.$procmux$1036_CMP $flatten\operation.$procmux$1041_CMP $flatten\operation.$procmux$1043_CMP $flatten\operation.$procmux$1044_CMP \operation.engine.rx [0] \operation.engine.done \writing \startup [7] }
+  ctrl outputs: { $flatten\operation.$0\operation[2:0] $flatten\operation.$procmux$1011_CMP $flatten\operation.$procmux$1014_CMP $flatten\operation.$procmux$1020_CMP $flatten\operation.$procmux$1021_CMP $flatten\operation.$procmux$1022_CMP $flatten\operation.$procmux$1030_CMP $flatten\operation.$procmux$1037_CMP $flatten\operation.$procmux$1105_CMP }
+  transition:      3'000 15'--------------0 ->      3'000 11'00000000010
+  transition:      3'000 15'0-------0-0---1 ->      3'000 11'00000000010
+  transition:      3'000 15'0--------01---1 ->      3'000 11'00000000010
+  transition:      3'000 15'0--------11---1 ->      3'111 11'11100000010
+  transition:      3'000 15'0-------1---0-1 ->      3'000 11'00000000010
+  transition:      3'000 15'0------01---1-1 ->      3'000 11'00000000010
+  transition:      3'000 15'0-----011---101 ->      3'110 11'11000000010
+  transition:      3'000 15'0-----011---111 ->      3'001 11'00100000010
+  transition:      3'000 15'0-----111---1-1 ->      3'000 11'00000000010
+  transition:      3'000 15'1-------------1 ->      3'000 11'00000000010
+  transition:      3'100 15'--------------0 ->      3'000 11'00001000000
+  transition:      3'100 15'0-------0-0---1 ->      3'100 11'10001000000
+  transition:      3'100 15'0--------01---1 ->      3'100 11'10001000000
+  transition:      3'100 15'0--------11---1 ->      3'111 11'11101000000
+  transition:      3'100 15'0-------1---0-1 ->      3'100 11'10001000000
+  transition:      3'100 15'0-0-----1---1-1 ->      3'100 11'10001000000
+  transition:      3'100 15'0-1-----1---1-1 ->      3'101 11'10101000000
+  transition:      3'100 15'1-------------1 ->      3'100 11'10001000000
+  transition:      3'010 15'--------------0 ->      3'000 11'00000010000
+  transition:      3'010 15'0-------0-0---1 ->      3'010 11'01000010000
+  transition:      3'010 15'0--------01---1 ->      3'010 11'01000010000
+  transition:      3'010 15'0--------11---1 ->      3'111 11'11100010000
+  transition:      3'010 15'0-------1---0-1 ->      3'010 11'01000010000
+  transition:      3'010 15'0-------1---1-1 ->      3'011 11'01100010000
+  transition:      3'010 15'1-------------1 ->      3'010 11'01000010000
+  transition:      3'110 15'--------------0 ->      3'000 11'00000000001
+  transition:      3'110 15'0-------0-0---1 ->      3'110 11'11000000001
+  transition:      3'110 15'0--------01---1 ->      3'110 11'11000000001
+  transition:      3'110 15'0--------11---1 ->      3'111 11'11100000001
+  transition:      3'110 15'0-------1---0-1 ->      3'110 11'11000000001
+  transition:      3'110 15'0-------1---1-1 ->      3'110 11'11000000001
+  transition:      3'110 15'1-------------1 ->      3'110 11'11000000001
+  transition:      3'001 15'--------------0 ->      3'000 11'00000000100
+  transition:      3'001 15'0-------0-0---1 ->      3'001 11'00100000100
+  transition:      3'001 15'0--------01---1 ->      3'001 11'00100000100
+  transition:      3'001 15'0--------11---1 ->      3'111 11'11100000100
+  transition:      3'001 15'0-------1---0-1 ->      3'001 11'00100000100
+  transition:      3'001 15'0----0--1---1-1 ->      3'001 11'00100000100
+  transition:      3'001 15'0-0-01--1---1-1 ->      3'001 11'00100000100
+  transition:      3'001 15'0-1-01--1---1-1 ->      3'010 11'01000000100
+  transition:      3'001 15'0---11--1---1-1 ->      3'001 11'00100000100
+  transition:      3'001 15'1-------------1 ->      3'001 11'00100000100
+  transition:      3'101 15'--------------0 ->      3'000 11'00010000000
+  transition:      3'101 15'0-------0-0---1 ->      3'101 11'10110000000
+  transition:      3'101 15'0--------01---1 ->      3'101 11'10110000000
+  transition:      3'101 15'0--------11---1 ->      3'111 11'11110000000
+  transition:      3'101 15'0-------1---0-1 ->      3'101 11'10110000000
+  transition:      3'101 15'00------1---1-1 ->      3'101 11'10110000000
+  transition:      3'101 15'01------1--01-1 ->      3'110 11'11010000000
+  transition:      3'101 15'01------1--11-1 ->      3'101 11'10110000000
+  transition:      3'101 15'1-------------1 ->      3'101 11'10110000000
+  transition:      3'011 15'--------------0 ->      3'000 11'00000100000
+  transition:      3'011 15'0-------0-0---1 ->      3'011 11'01100100000
+  transition:      3'011 15'0--------01---1 ->      3'011 11'01100100000
+  transition:      3'011 15'0--------11---1 ->      3'111 11'11100100000
+  transition:      3'011 15'0-------1---0-1 ->      3'011 11'01100100000
+  transition:      3'011 15'00------1---1-1 ->      3'011 11'01100100000
+  transition:      3'011 15'01-0----1---1-1 ->      3'100 11'10000100000
+  transition:      3'011 15'01-1----1---1-1 ->      3'011 11'01100100000
+  transition:      3'011 15'1-------------1 ->      3'011 11'01100100000
+  transition:      3'111 15'--------------0 ->      3'000 11'00000001000
+  transition:      3'111 15'0-------0-0---1 ->      3'111 11'11100001000
+  transition:      3'111 15'0--------01---1 ->      3'111 11'11100001000
+  transition:      3'111 15'0--------11---1 ->      3'111 11'11100001000
+  transition:      3'111 15'0-------1---0-1 ->      3'111 11'11100001000
+  transition:      3'111 15'0-------1---1-1 ->      3'000 11'00000001000
+  transition:      3'111 15'1-------------1 ->      3'111 11'11100001000
+Extracting FSM `\state' from module `\top_load_flash'.
+  found $dff cell for state register: $procdff$1837
+  root of input selection tree: $0\state[3:0]
+  found reset state: 4'0000 (guessed from mux tree)
+  found ctrl input: $procmux$1420_CMP
+  found ctrl input: $procmux$1417_CMP
+  found ctrl input: $procmux$1459_CMP
+  found ctrl input: $procmux$1515_CMP
+  found ctrl input: $procmux$1509_CMP
+  found ctrl input: $procmux$1503_CMP
+  found ctrl input: $procmux$1414_CMP
+  found ctrl input: $procmux$1432_CMP
+  found ctrl input: $procmux$1491_CMP
+  found ctrl input: $procmux$1488_CMP
+  found ctrl input: $procmux$1485_CMP
+  found ctrl input: $procmux$1482_CMP
+  found ctrl input: $procmux$1479_CMP
+  found ctrl input: $procmux$1476_CMP
+  found ctrl input: $auto$opt_reduce.cc:137:opt_pmux$1893
+  found state code: 4'0000
+  found ctrl input: \link.rx_valid
+  found ctrl input: $procmux$1455_CTRL
+  found ctrl input: $procmux$1522_CMP
+  found state code: 4'1010
+  found state code: 4'0010
+  found state code: 4'0001
+  found ctrl input: $procmux$1512_CMP
+  found ctrl input: \writing
+  found state code: 4'0100
+  found state code: 4'0011
+  found ctrl input: $procmux$1473_CMP
+  found ctrl input: \link.tx_ready
+  found state code: 4'0101
+  found ctrl input: $procmux$1410_CMP
+  found state code: 4'0110
+  found ctrl input: \operation.done
+  found state code: 4'0111
+  found state code: 4'1000
+  found state code: 4'1011
+  found state code: 4'1100
+  found state code: 4'1101
+  found ctrl input: $rtl/top_load_flash.sv:106$eq$642_Y
+  found state code: 4'1001
+  found ctrl output: $rtl/top_load_flash.sv:74$ne$631_Y
+  found ctrl output: $rtl/top_load_flash.sv:74$ne$629_Y
+  found ctrl output: $procmux$1432_CMP
+  found ctrl output: $procmux$1414_CMP
+  found ctrl output: $procmux$1515_CMP
+  found ctrl output: $procmux$1509_CMP
+  found ctrl output: $procmux$1459_CMP
+  found ctrl output: $procmux$1470_CMP
+  found ctrl output: $procmux$1476_CMP
+  found ctrl output: $procmux$1479_CMP
+  found ctrl output: $procmux$1482_CMP
+  found ctrl output: $procmux$1485_CMP
+  found ctrl output: $procmux$1488_CMP
+  found ctrl output: $procmux$1491_CMP
+  found ctrl output: $procmux$1503_CMP
+  found ctrl output: $procmux$1518_CMP
+  ctrl inputs: { \operation.done \link.rx_valid \link.tx_ready $procmux$1522_CMP $procmux$1512_CMP $procmux$1473_CMP $procmux$1455_CTRL $procmux$1420_CMP $procmux$1417_CMP $procmux$1410_CMP $rtl/top_load_flash.sv:106$eq$642_Y \writing $auto$opt_reduce.cc:137:opt_pmux$1893 }
+  ctrl outputs: { $procmux$1518_CMP $procmux$1515_CMP $procmux$1509_CMP $procmux$1503_CMP $procmux$1491_CMP $procmux$1488_CMP $procmux$1485_CMP $procmux$1482_CMP $procmux$1479_CMP $procmux$1476_CMP $procmux$1470_CMP $procmux$1459_CMP $procmux$1432_CMP $procmux$1414_CMP $rtl/top_load_flash.sv:74$ne$631_Y $rtl/top_load_flash.sv:74$ne$629_Y $0\state[3:0] }
+  transition:     4'0000 13'-0-----00---- ->     4'0000 20'00000000000100110000
+  transition:     4'0000 13'-1-0--000---- ->     4'1010 20'00000000000100111010
+  transition:     4'0000 13'-1-1---00---- ->     4'0001 20'00000000000100110001
+  transition:     4'0000 13'-1----100---- ->     4'0010 20'00000000000100110010
+  transition:     4'0000 13'-------01---- ->     4'1010 20'00000000000100111010
+  transition:     4'0000 13'-------1----- ->     4'0000 20'00000000000100110000
+  transition:     4'1000 13'--0----00---- ->     4'1000 20'00000100000000111000
+  transition:     4'1000 13'--1----00---- ->     4'1011 20'00000100000000111011
+  transition:     4'1000 13'-------01---- ->     4'1010 20'00000100000000111010
+  transition:     4'1000 13'-------1----- ->     4'0000 20'00000100000000110000
+  transition:     4'0100 13'--0----00---- ->     4'0100 20'00010000000000110100
+  transition:     4'0100 13'--1----00---- ->     4'0101 20'00010000000000110101
+  transition:     4'0100 13'-------01---- ->     4'1010 20'00010000000000111010
+  transition:     4'0100 13'-------1----- ->     4'0000 20'00010000000000110000
+  transition:     4'1100 13'--0----00---- ->     4'1100 20'00000001000000111100
+  transition:     4'1100 13'--1----00---- ->     4'1101 20'00000001000000111101
+  transition:     4'1100 13'-------01---- ->     4'1010 20'00000001000000111010
+  transition:     4'1100 13'-------1----- ->     4'0000 20'00000001000000110000
+  transition:     4'0010 13'-0-----00---- ->     4'0010 20'01000000000000110010
+  transition:     4'0010 13'-1--0--00--0- ->     4'0100 20'01000000000000110100
+  transition:     4'0010 13'-1--0--00--1- ->     4'0011 20'01000000000000110011
+  transition:     4'0010 13'-1--1--00---- ->     4'1010 20'01000000000000111010
+  transition:     4'0010 13'-------01---- ->     4'1010 20'01000000000000111010
+  transition:     4'0010 13'-------1----- ->     4'0000 20'01000000000000110000
+  transition:     4'1010 13'--0----00---- ->     4'1010 20'00000000001000111010
+  transition:     4'1010 13'--1----00---- ->     4'0000 20'00000000001000110000
+  transition:     4'1010 13'-------01---- ->     4'1010 20'00000000001000111010
+  transition:     4'1010 13'-------1----- ->     4'0000 20'00000000001000110000
+  transition:     4'0110 13'0------00---- ->     4'0110 20'00000000000010100110
+  transition:     4'0110 13'1------00---- ->     4'0111 20'00000000000010100111
+  transition:     4'0110 13'-------01---- ->     4'1010 20'00000000000010101010
+  transition:     4'0110 13'-------1----- ->     4'0000 20'00000000000010100000
+  transition:     4'0001 13'--0----00---- ->     4'0001 20'10000000000000110001
+  transition:     4'0001 13'--1----00---- ->     4'0000 20'10000000000000110000
+  transition:     4'0001 13'-------01---- ->     4'1010 20'10000000000000111010
+  transition:     4'0001 13'-------1----- ->     4'0000 20'10000000000000110000
+  transition:     4'1001 13'--0----00---- ->     4'1001 20'00000000010000111001
+  transition:     4'1001 13'--1--0-00---- ->     4'1001 20'00000000010000111001
+  transition:     4'1001 13'--1--1-00---- ->     4'0000 20'00000000010000110000
+  transition:     4'1001 13'-------01---- ->     4'1010 20'00000000010000111010
+  transition:     4'1001 13'-------1----- ->     4'0000 20'00000000010000110000
+  transition:     4'0101 13'-0-----00---- ->     4'0101 20'00000000000001110101
+  transition:     4'0101 13'-1-----000--- ->     4'1010 20'00000000000001111010
+  transition:     4'0101 13'-1-----001--- ->     4'0110 20'00000000000001110110
+  transition:     4'0101 13'-------01---- ->     4'1010 20'00000000000001111010
+  transition:     4'0101 13'-------1----- ->     4'0000 20'00000000000001110000
+  transition:     4'1101 13'--0----00---- ->     4'1101 20'00000000100000111101
+  transition:     4'1101 13'--1----00-0-- ->     4'0000 20'00000000100000110000
+  transition:     4'1101 13'--1----00-1-- ->     4'1001 20'00000000100000111001
+  transition:     4'1101 13'-------01---- ->     4'1010 20'00000000100000111010
+  transition:     4'1101 13'-------1----- ->     4'0000 20'00000000100000110000
+  transition:     4'0011 13'-0-----00---- ->     4'0011 20'00100000000000110011
+  transition:     4'0011 13'-1---0-00---- ->     4'0011 20'00100000000000110011
+  transition:     4'0011 13'-1---1-00---- ->     4'0100 20'00100000000000110100
+  transition:     4'0011 13'-------01---- ->     4'1010 20'00100000000000111010
+  transition:     4'0011 13'-------1----- ->     4'0000 20'00100000000000110000
+  transition:     4'1011 13'--0----00---- ->     4'1011 20'00000010000000111011
+  transition:     4'1011 13'--1----00---- ->     4'1100 20'00000010000000111100
+  transition:     4'1011 13'-------01---- ->     4'1010 20'00000010000000111010
+  transition:     4'1011 13'-------1----- ->     4'0000 20'00000010000000110000
+  transition:     4'0111 13'--0----00---- ->     4'0111 20'00001000000000010111
+  transition:     4'0111 13'--1----00---- ->     4'1000 20'00001000000000011000
+  transition:     4'0111 13'-------01---- ->     4'1010 20'00001000000000011010
+  transition:     4'0111 13'-------1----- ->     4'0000 20'00001000000000010000
+
+5.12.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$1904' from module `\top_load_flash'.
+  Removing unused input signal $auto$opt_reduce.cc:137:opt_pmux$1893.
+Optimizing FSM `$fsm$\operation.operation$1894' from module `\top_load_flash'.
+  Merging pattern 15'0-------1---0-1 and 15'0-------1---1-1 from group (3 3 11'11000000001).
+  Merging pattern 15'0-------1---1-1 and 15'0-------1---0-1 from group (3 3 11'11000000001).
+  Merging pattern 15'0--------01---1 and 15'0--------11---1 from group (7 7 11'11100001000).
+  Merging pattern 15'0--------11---1 and 15'0--------01---1 from group (7 7 11'11100001000).
+
+5.12.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 67 unused cells and 67 unused wires.
+<suppressed ~68 debug messages>
+
+5.12.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$1904' from module `\top_load_flash'.
+  Removing unused output signal $0\state[3:0] [0].
+  Removing unused output signal $0\state[3:0] [1].
+  Removing unused output signal $0\state[3:0] [2].
+  Removing unused output signal $0\state[3:0] [3].
+Optimizing FSM `$fsm$\operation.operation$1894' from module `\top_load_flash'.
+  Removing unused output signal $flatten\operation.$0\operation[2:0] [0].
+  Removing unused output signal $flatten\operation.$0\operation[2:0] [1].
+  Removing unused output signal $flatten\operation.$0\operation[2:0] [2].
+
+5.12.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\state$1904' from module `\top_load_flash' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  0000 -> -------------1
+  1000 -> ------------1-
+  0100 -> -----------1--
+  1100 -> ----------1---
+  0010 -> ---------1----
+  1010 -> --------1-----
+  0110 -> -------1------
+  0001 -> ------1-------
+  1001 -> -----1--------
+  0101 -> ----1---------
+  1101 -> ---1----------
+  0011 -> --1-----------
+  1011 -> -1------------
+  0111 -> 1-------------
+Recoding FSM `$fsm$\operation.operation$1894' from module `\top_load_flash' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> -------1
+  100 -> ------1-
+  010 -> -----1--
+  110 -> ----1---
+  001 -> ---1----
+  101 -> --1-----
+  011 -> -1------
+  111 -> 1-------
+
+5.12.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\state$1904' from module `top_load_flash':
+-------------------------------------
+
+  Information on FSM $fsm$\state$1904 (\state):
+
+  Number of input signals:   12
+  Number of output signals:  16
+  Number of state bits:      14
+
+  Input signals:
+    0: \writing
+    1: $rtl/top_load_flash.sv:106$eq$642_Y
+    2: $procmux$1410_CMP
+    3: $procmux$1417_CMP
+    4: $procmux$1420_CMP
+    5: $procmux$1455_CTRL
+    6: $procmux$1473_CMP
+    7: $procmux$1512_CMP
+    8: $procmux$1522_CMP
+    9: \link.tx_ready
+   10: \link.rx_valid
+   11: \operation.done
+
+  Output signals:
+    0: $rtl/top_load_flash.sv:74$ne$629_Y
+    1: $rtl/top_load_flash.sv:74$ne$631_Y
+    2: $procmux$1414_CMP
+    3: $procmux$1432_CMP
+    4: $procmux$1459_CMP
+    5: $procmux$1470_CMP
+    6: $procmux$1476_CMP
+    7: $procmux$1479_CMP
+    8: $procmux$1482_CMP
+    9: $procmux$1485_CMP
+   10: $procmux$1488_CMP
+   11: $procmux$1491_CMP
+   12: $procmux$1503_CMP
+   13: $procmux$1509_CMP
+   14: $procmux$1515_CMP
+   15: $procmux$1518_CMP
+
+  State encoding:
+    0: 14'-------------1  <RESET STATE>
+    1: 14'------------1-
+    2: 14'-----------1--
+    3: 14'----------1---
+    4: 14'---------1----
+    5: 14'--------1-----
+    6: 14'-------1------
+    7: 14'------1-------
+    8: 14'-----1--------
+    9: 14'----1---------
+   10: 14'---1----------
+   11: 14'--1-----------
+   12: 14'-1------------
+   13: 14'1-------------
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 12'-0-----00---   ->     0 16'0000000000010011
+      1:     0 12'-------1----   ->     0 16'0000000000010011
+      2:     0 12'-1----100---   ->     4 16'0000000000010011
+      3:     0 12'-1-0--000---   ->     5 16'0000000000010011
+      4:     0 12'-------01---   ->     5 16'0000000000010011
+      5:     0 12'-1-1---00---   ->     7 16'0000000000010011
+      6:     1 12'-------1----   ->     0 16'0000010000000011
+      7:     1 12'--0----00---   ->     1 16'0000010000000011
+      8:     1 12'-------01---   ->     5 16'0000010000000011
+      9:     1 12'--1----00---   ->    12 16'0000010000000011
+     10:     2 12'-------1----   ->     0 16'0001000000000011
+     11:     2 12'--0----00---   ->     2 16'0001000000000011
+     12:     2 12'-------01---   ->     5 16'0001000000000011
+     13:     2 12'--1----00---   ->     9 16'0001000000000011
+     14:     3 12'-------1----   ->     0 16'0000000100000011
+     15:     3 12'--0----00---   ->     3 16'0000000100000011
+     16:     3 12'-------01---   ->     5 16'0000000100000011
+     17:     3 12'--1----00---   ->    10 16'0000000100000011
+     18:     4 12'-------1----   ->     0 16'0100000000000011
+     19:     4 12'-1--0--00--0   ->     2 16'0100000000000011
+     20:     4 12'-0-----00---   ->     4 16'0100000000000011
+     21:     4 12'-1--1--00---   ->     5 16'0100000000000011
+     22:     4 12'-------01---   ->     5 16'0100000000000011
+     23:     4 12'-1--0--00--1   ->    11 16'0100000000000011
+     24:     5 12'--1----00---   ->     0 16'0000000000100011
+     25:     5 12'-------1----   ->     0 16'0000000000100011
+     26:     5 12'--0----00---   ->     5 16'0000000000100011
+     27:     5 12'-------01---   ->     5 16'0000000000100011
+     28:     6 12'-------1----   ->     0 16'0000000000001010
+     29:     6 12'-------01---   ->     5 16'0000000000001010
+     30:     6 12'0------00---   ->     6 16'0000000000001010
+     31:     6 12'1------00---   ->    13 16'0000000000001010
+     32:     7 12'--1----00---   ->     0 16'1000000000000011
+     33:     7 12'-------1----   ->     0 16'1000000000000011
+     34:     7 12'-------01---   ->     5 16'1000000000000011
+     35:     7 12'--0----00---   ->     7 16'1000000000000011
+     36:     8 12'--1--1-00---   ->     0 16'0000000001000011
+     37:     8 12'-------1----   ->     0 16'0000000001000011
+     38:     8 12'-------01---   ->     5 16'0000000001000011
+     39:     8 12'--1--0-00---   ->     8 16'0000000001000011
+     40:     8 12'--0----00---   ->     8 16'0000000001000011
+     41:     9 12'-------1----   ->     0 16'0000000000000111
+     42:     9 12'-1-----000--   ->     5 16'0000000000000111
+     43:     9 12'-------01---   ->     5 16'0000000000000111
+     44:     9 12'-1-----001--   ->     6 16'0000000000000111
+     45:     9 12'-0-----00---   ->     9 16'0000000000000111
+     46:    10 12'--1----00-0-   ->     0 16'0000000010000011
+     47:    10 12'-------1----   ->     0 16'0000000010000011
+     48:    10 12'-------01---   ->     5 16'0000000010000011
+     49:    10 12'--1----00-1-   ->     8 16'0000000010000011
+     50:    10 12'--0----00---   ->    10 16'0000000010000011
+     51:    11 12'-------1----   ->     0 16'0010000000000011
+     52:    11 12'-1---1-00---   ->     2 16'0010000000000011
+     53:    11 12'-------01---   ->     5 16'0010000000000011
+     54:    11 12'-1---0-00---   ->    11 16'0010000000000011
+     55:    11 12'-0-----00---   ->    11 16'0010000000000011
+     56:    12 12'-------1----   ->     0 16'0000001000000011
+     57:    12 12'--1----00---   ->     3 16'0000001000000011
+     58:    12 12'-------01---   ->     5 16'0000001000000011
+     59:    12 12'--0----00---   ->    12 16'0000001000000011
+     60:    13 12'-------1----   ->     0 16'0000100000000001
+     61:    13 12'--1----00---   ->     1 16'0000100000000001
+     62:    13 12'-------01---   ->     5 16'0000100000000001
+     63:    13 12'--0----00---   ->    13 16'0000100000000001
+
+-------------------------------------
+
+FSM `$fsm$\operation.operation$1894' from module `top_load_flash':
+-------------------------------------
+
+  Information on FSM $fsm$\operation.operation$1894 (\operation.operation):
+
+  Number of input signals:   15
+  Number of output signals:   8
+  Number of state bits:       8
+
+  Input signals:
+    0: \startup [7]
+    1: \writing
+    2: \operation.engine.done
+    3: \operation.engine.rx [0]
+    4: $flatten\operation.$procmux$1044_CMP
+    5: $flatten\operation.$procmux$1043_CMP
+    6: $flatten\operation.$procmux$1041_CMP
+    7: $flatten\operation.$procmux$1036_CMP
+    8: $flatten\operation.$procmux$1034_CMP
+    9: $flatten\operation.$procmux$1029_CMP
+   10: $flatten\operation.$procmux$1027_CMP
+   11: $flatten\operation.$procmux$1017_CMP
+   12: $flatten\operation.$procmux$1013_CMP
+   13: $flatten\operation.$procmux$1009_CMP
+   14: $flatten\operation.$procmux$1000_CMP
+
+  Output signals:
+    0: $flatten\operation.$procmux$1105_CMP
+    1: $flatten\operation.$procmux$1037_CMP
+    2: $flatten\operation.$procmux$1030_CMP
+    3: $flatten\operation.$procmux$1022_CMP
+    4: $flatten\operation.$procmux$1021_CMP
+    5: $flatten\operation.$procmux$1020_CMP
+    6: $flatten\operation.$procmux$1014_CMP
+    7: $flatten\operation.$procmux$1011_CMP
+
+  State encoding:
+    0: 8'-------1  <RESET STATE>
+    1: 8'------1-
+    2: 8'-----1--
+    3: 8'----1---
+    4: 8'---1----
+    5: 8'--1-----
+    6: 8'-1------
+    7: 8'1-------
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 15'--------------0   ->     0 8'00000010
+      1:     0 15'0-------1---0-1   ->     0 8'00000010
+      2:     0 15'0------01---1-1   ->     0 8'00000010
+      3:     0 15'0-----111---1-1   ->     0 8'00000010
+      4:     0 15'0-------0-0---1   ->     0 8'00000010
+      5:     0 15'0--------01---1   ->     0 8'00000010
+      6:     0 15'1-------------1   ->     0 8'00000010
+      7:     0 15'0-----011---101   ->     3 8'00000010
+      8:     0 15'0-----011---111   ->     4 8'00000010
+      9:     0 15'0--------11---1   ->     7 8'00000010
+     10:     1 15'--------------0   ->     0 8'01000000
+     11:     1 15'0-------1---0-1   ->     1 8'01000000
+     12:     1 15'0-0-----1---1-1   ->     1 8'01000000
+     13:     1 15'0-------0-0---1   ->     1 8'01000000
+     14:     1 15'0--------01---1   ->     1 8'01000000
+     15:     1 15'1-------------1   ->     1 8'01000000
+     16:     1 15'0-1-----1---1-1   ->     5 8'01000000
+     17:     1 15'0--------11---1   ->     7 8'01000000
+     18:     2 15'--------------0   ->     0 8'00010000
+     19:     2 15'0-------1---0-1   ->     2 8'00010000
+     20:     2 15'0-------0-0---1   ->     2 8'00010000
+     21:     2 15'0--------01---1   ->     2 8'00010000
+     22:     2 15'1-------------1   ->     2 8'00010000
+     23:     2 15'0-------1---1-1   ->     6 8'00010000
+     24:     2 15'0--------11---1   ->     7 8'00010000
+     25:     3 15'--------------0   ->     0 8'00000001
+     26:     3 15'0-------0-0---1   ->     3 8'00000001
+     27:     3 15'0--------01---1   ->     3 8'00000001
+     28:     3 15'0-------1-----1   ->     3 8'00000001
+     29:     3 15'1-------------1   ->     3 8'00000001
+     30:     3 15'0--------11---1   ->     7 8'00000001
+     31:     4 15'--------------0   ->     0 8'00000100
+     32:     4 15'0-1-01--1---1-1   ->     2 8'00000100
+     33:     4 15'0-------1---0-1   ->     4 8'00000100
+     34:     4 15'0----0--1---1-1   ->     4 8'00000100
+     35:     4 15'0-0-01--1---1-1   ->     4 8'00000100
+     36:     4 15'0---11--1---1-1   ->     4 8'00000100
+     37:     4 15'0-------0-0---1   ->     4 8'00000100
+     38:     4 15'0--------01---1   ->     4 8'00000100
+     39:     4 15'1-------------1   ->     4 8'00000100
+     40:     4 15'0--------11---1   ->     7 8'00000100
+     41:     5 15'--------------0   ->     0 8'10000000
+     42:     5 15'01------1--01-1   ->     3 8'10000000
+     43:     5 15'0-------1---0-1   ->     5 8'10000000
+     44:     5 15'01------1--11-1   ->     5 8'10000000
+     45:     5 15'00------1---1-1   ->     5 8'10000000
+     46:     5 15'0-------0-0---1   ->     5 8'10000000
+     47:     5 15'0--------01---1   ->     5 8'10000000
+     48:     5 15'1-------------1   ->     5 8'10000000
+     49:     5 15'0--------11---1   ->     7 8'10000000
+     50:     6 15'--------------0   ->     0 8'00100000
+     51:     6 15'01-0----1---1-1   ->     1 8'00100000
+     52:     6 15'0-------1---0-1   ->     6 8'00100000
+     53:     6 15'01-1----1---1-1   ->     6 8'00100000
+     54:     6 15'00------1---1-1   ->     6 8'00100000
+     55:     6 15'0-------0-0---1   ->     6 8'00100000
+     56:     6 15'0--------01---1   ->     6 8'00100000
+     57:     6 15'1-------------1   ->     6 8'00100000
+     58:     6 15'0--------11---1   ->     7 8'00100000
+     59:     7 15'--------------0   ->     0 8'00001000
+     60:     7 15'0-------1---1-1   ->     0 8'00001000
+     61:     7 15'0-------1---0-1   ->     7 8'00001000
+     62:     7 15'0-------0-0---1   ->     7 8'00001000
+     63:     7 15'0---------1---1   ->     7 8'00001000
+     64:     7 15'1-------------1   ->     7 8'00001000
+
+-------------------------------------
+
+5.12.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\state$1904' from module `\top_load_flash'.
+Mapping FSM `$fsm$\operation.operation$1894' from module `\top_load_flash'.
+
+5.13. Executing OPT pass (performing simple optimizations).
+
+5.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~16 debug messages>
+
+5.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 578 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 534 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~132 debug messages>
+Removed a total of 44 cells.
+
+5.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~334 debug messages>
+
+5.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+Performed a total of 0 changes.
+
+5.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 534 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$1834 ($dff) from module top_load_flash (D = $procmux$1579_Y, Q = \index, rval = 5'00000).
+Adding EN signal on $auto$ff.cc:337:slice$2304 ($sdff) from module top_load_flash (D = $procmux$1564_Y, Q = \index).
+Adding SRST signal on $procdff$1835 ($dff) from module top_load_flash (D = $procmux$1409_Y, Q = \go, rval = 1'0).
+Adding SRST signal on $procdff$1836 ($dff) from module top_load_flash (D = $procmux$1552_Y, Q = \page, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$2327 ($sdff) from module top_load_flash (D = \link.rx_data [3:0], Q = \page).
+Adding SRST signal on $procdff$1838 ($dff) from module top_load_flash (D = $procmux$1461_Y, Q = \writing, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2335 ($sdff) from module top_load_flash (D = $procmux$1455_CMP [0], Q = \writing).
+Adding SRST signal on $procdff$1839 ($dff) from module top_load_flash (D = $procmux$1434_Y, Q = \result, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$2341 ($sdff) from module top_load_flash (D = \operation.status, Q = \result).
+Adding SRST signal on $flatten\link.$procdff$1866 ($dff) from module top_load_flash (D = { \link.cs_n [0] \flash_cs_n }, Q = \link.cs_n, rval = 2'00).
+Adding SRST signal on $flatten\link.$procdff$1865 ($dff) from module top_load_flash (D = { \link.mosi [0] \spi_mosi }, Q = \link.mosi, rval = 2'00).
+Adding SRST signal on $flatten\link.$procdff$1864 ($dff) from module top_load_flash (D = { \link.sck [1:0] \spi_sck }, Q = \link.sck, rval = 3'000).
+Adding SRST signal on $flatten\link.$procdff$1863 ($dff) from module top_load_flash (D = $flatten\link.$procmux$1778_Y, Q = \link.outgoing_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2350 ($sdff) from module top_load_flash (D = \link.tx_valid, Q = \link.outgoing_valid).
+Adding SRST signal on $flatten\link.$procdff$1862 ($dff) from module top_load_flash (D = $flatten\link.$procmux$1785_Y, Q = \link.outgoing, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$2354 ($sdff) from module top_load_flash (D = $flatten\link.$rtl/spi_byte_link.sv:44$ternary$15_Y, Q = \link.outgoing).
+Adding SRST signal on $flatten\link.$procdff$1861 ($dff) from module top_load_flash (D = $flatten\link.$procmux$1790_Y, Q = \link.incoming, rval = 15'000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$2358 ($sdff) from module top_load_flash (D = { \link.incoming [13:0] \link.mosi [1] }, Q = \link.incoming).
+Adding SRST signal on $flatten\link.$procdff$1860 ($dff) from module top_load_flash (D = $flatten\link.$procmux$1795_Y, Q = \link.index, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$2360 ($sdff) from module top_load_flash (D = $flatten\link.$rtl/spi_byte_link.sv:56$add$19_Y, Q = \link.index).
+Adding SRST signal on $flatten\link.$procdff$1859 ($dff) from module top_load_flash (D = \link.outgoing_valid, Q = \link.tx_ready, rval = 1'0).
+Adding SRST signal on $flatten\link.$procdff$1858 ($dff) from module top_load_flash (D = $flatten\link.$procmux$1754_Y, Q = \link.rx_error, rval = 1'0).
+Adding SRST signal on $flatten\link.$procdff$1857 ($dff) from module top_load_flash (D = $flatten\link.$procmux$1767_Y, Q = \link.rx_valid, rval = 1'0).
+Adding SRST signal on $flatten\link.$procdff$1856 ($dff) from module top_load_flash (D = $flatten\link.$procmux$1805_Y, Q = \link.rx_data, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$2383 ($sdff) from module top_load_flash (D = { \link.incoming [6:0] \link.mosi [1] }, Q = \link.rx_data).
+Adding SRST signal on $flatten\operation.\engine.$procdff$1848 ($dff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1742_Y, Q = \operation.engine.sck, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2387 ($sdff) from module top_load_flash (D = $flatten\operation.\engine.$rtl/flash_byte.sv:26$logic_not$24_Y, Q = \operation.engine.sck).
+Adding SRST signal on $flatten\operation.\engine.$procdff$1849 ($dff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1734_Y, Q = \operation.engine.mosi, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2391 ($sdff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1734_Y, Q = \operation.engine.mosi).
+Adding SRST signal on $flatten\operation.\engine.$procdff$1850 ($dff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1718_Y, Q = \operation.engine.busy, rval = 1'0).
+Adding SRST signal on $flatten\operation.\engine.$procdff$1851 ($dff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1643_Y, Q = \operation.engine.done, rval = 1'0).
+Adding SRST signal on $flatten\operation.\engine.$procdff$1852 ($dff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1702_Y, Q = \operation.engine.rx, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$2413 ($sdff) from module top_load_flash (D = { \operation.engine.rx [6:0] \spi_miso }, Q = \operation.engine.rx).
+Adding SRST signal on $flatten\operation.\engine.$procdff$1853 ($dff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1691_Y, Q = \operation.engine.shifter, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$2419 ($sdff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1691_Y, Q = \operation.engine.shifter).
+Adding SRST signal on $flatten\operation.\engine.$procdff$1854 ($dff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1675_Y, Q = \operation.engine.bit_index, rval = 3'000).
+Adding EN signal on $auto$ff.cc:337:slice$2431 ($sdff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1675_Y, Q = \operation.engine.bit_index).
+Adding SRST signal on $flatten\operation.\engine.$procdff$1855 ($dff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1659_Y, Q = \operation.engine.divider, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$2443 ($sdff) from module top_load_flash (D = $flatten\operation.\engine.$procmux$1659_Y, Q = \operation.engine.divider).
+Adding SRST signal on $flatten\operation.$procdff$1831 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$981_Y, Q = \operation.gap_count, rval = 7'0000000).
+Adding EN signal on $auto$ff.cc:337:slice$2447 ($sdff) from module top_load_flash (D = $flatten\operation.$procmux$974_Y, Q = \operation.gap_count).
+Adding SRST signal on $flatten\operation.$procdff$1830 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$999_Y, Q = \operation.timer, rval = 24'000000000000000000000000).
+Adding SRST signal on $flatten\operation.$procdff$1829 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$1046_Y, Q = \operation.idx, rval = 6'000000).
+Adding EN signal on $auto$ff.cc:337:slice$2476 ($sdff) from module top_load_flash (D = $flatten\operation.$procmux$1040_Y, Q = \operation.idx).
+Adding SRST signal on $flatten\operation.$procdff$1827 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$1138_Y, Q = \operation.state, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$2488 ($sdff) from module top_load_flash (D = $flatten\operation.$procmux$1138_Y, Q = \operation.state).
+Adding SRST signal on $flatten\operation.$procdff$1826 ($dff) from module top_load_flash (D = { $flatten\operation.$procmux$773_Y $flatten\operation.$procmux$717_Y $flatten\operation.$procmux$744_Y }, Q = \operation.jedec_id, rval = 24'000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$2504 ($sdff) from module top_load_flash (D = $flatten\operation.$procmux$711_Y, Q = \operation.jedec_id [15:8]).
+Adding EN signal on $auto$ff.cc:337:slice$2504 ($sdff) from module top_load_flash (D = $flatten\operation.$procmux$738_Y, Q = \operation.jedec_id [7:0]).
+Adding EN signal on $auto$ff.cc:337:slice$2504 ($sdff) from module top_load_flash (D = $flatten\operation.$procmux$767_Y, Q = \operation.jedec_id [23:16]).
+Adding SRST signal on $flatten\operation.$procdff$1825 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$1219_Y [2], Q = \operation.status [2], rval = 1'0).
+Adding SRST signal on $flatten\operation.$procdff$1825 ($dff) from module top_load_flash (D = { $flatten\operation.$procmux$1211_Y [7:3] $flatten\operation.$procmux$1211_Y [1:0] }, Q = { \operation.status [7:3] \operation.status [1:0] }, rval = 7'0000000).
+Adding EN signal on $auto$ff.cc:337:slice$2551 ($sdff) from module top_load_flash (D = { $flatten\operation.$procmux$1211_Y [7:3] $flatten\operation.$procmux$1211_Y [1:0] }, Q = { \operation.status [7:3] \operation.status [1:0] }).
+Adding EN signal on $auto$ff.cc:337:slice$2550 ($sdff) from module top_load_flash (D = $flatten\operation.$procmux$1219_Y [2], Q = \operation.status [2]).
+Adding SRST signal on $flatten\operation.$procdff$1824 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$1253_Y, Q = \operation.owns_bus, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2606 ($sdff) from module top_load_flash (D = $flatten\operation.$procmux$1253_Y, Q = \operation.owns_bus).
+Adding SRST signal on $flatten\operation.$procdff$1823 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$1279_Y, Q = \operation.read_index, rval = 5'00000).
+Adding EN signal on $auto$ff.cc:337:slice$2638 ($sdff) from module top_load_flash (D = \operation.data_index [4:0], Q = \operation.read_index).
+Adding SRST signal on $flatten\operation.$procdff$1822 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$882_Y, Q = \operation.read_valid, rval = 1'0).
+Adding SRST signal on $flatten\operation.$procdff$1821 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$1295_Y, Q = \operation.read_byte, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$2655 ($sdff) from module top_load_flash (D = \operation.engine.rx, Q = \operation.read_byte).
+Adding SRST signal on $flatten\operation.$procdff$1820 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$933_Y, Q = \operation.done, rval = 1'0).
+Adding SRST signal on $flatten\operation.$procdff$1819 ($dff) from module top_load_flash (D = $flatten\operation.$procmux$1338_Y, Q = \operation.cs_n, rval = 1'1).
+Adding EN signal on $auto$ff.cc:337:slice$2662 ($sdff) from module top_load_flash (D = $flatten\operation.$procmux$1338_Y, Q = \operation.cs_n).
+
+5.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 99 unused cells and 170 unused wires.
+<suppressed ~100 debug messages>
+
+5.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~13 debug messages>
+
+5.13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~221 debug messages>
+
+5.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+Performed a total of 0 changes.
+
+5.13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 596 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 533 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 526 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~210 debug messages>
+Removed a total of 70 cells.
+
+5.13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 0 unused cells and 70 unused wires.
+<suppressed ~1 debug messages>
+
+5.13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.13.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.13.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~223 debug messages>
+
+5.13.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+Performed a total of 0 changes.
+
+5.13.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 526 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.13.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.13.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.13.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.13.23. Finished fast OPT passes. (There is nothing left to do.)
+
+5.14. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2309 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2311 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2313 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2315 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2004 ($eq).
+Removed top 2 bits (of 5) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2099 ($eq).
+Removed top 1 bits (of 6) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2103 ($eq).
+Removed top 1 bits (of 6) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2128 ($eq).
+Removed top 2 bits (of 5) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2132 ($eq).
+Removed top 1 bits (of 7) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2153 ($eq).
+Removed top 2 bits (of 7) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2170 ($eq).
+Removed top 1 bits (of 6) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2174 ($eq).
+Removed top 1 bits (of 3) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2186 ($eq).
+Removed top 2 bits (of 7) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2195 ($eq).
+Removed top 2 bits (of 5) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2203 ($eq).
+Removed top 3 bits (of 7) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2207 ($eq).
+Removed top 1 bits (of 6) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2211 ($eq).
+Removed top 1 bits (of 6) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2232 ($eq).
+Removed top 1 bits (of 5) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2236 ($eq).
+Removed top 1 bits (of 6) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2261 ($eq).
+Removed top 2 bits (of 5) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2265 ($eq).
+Removed top 1 bits (of 4) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2269 ($eq).
+Removed top 2 bits (of 4) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2277 ($eq).
+Removed top 1 bits (of 4) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2286 ($eq).
+Removed top 3 bits (of 4) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2290 ($eq).
+Removed top 1 bits (of 4) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2294 ($eq).
+Removed top 1 bits (of 3) from port B of cell top_load_flash.$auto$fsm_map.cc:77:implement_pattern_cache$2296 ($eq).
+Removed top 28 bits (of 32) from port B of cell top_load_flash.$rtl/top_load_flash.sv:88$gt$637 ($gt).
+Removed top 1 bits (of 8) from port B of cell top_load_flash.$rtl/top_load_flash.sv:97$eq$641 ($eq).
+Removed top 1 bits (of 8) from FF cell top_load_flash.$auto$ff.cc:337:slice$2420 ($sdffe).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2440 ($ne).
+Removed top 5 bits (of 7) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2450 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2499 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2501 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2528 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2530 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2543 ($ne).
+Removed top 4 bits (of 5) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2578 ($ne).
+Removed top 1 bits (of 2) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2583 ($ne).
+Removed top 1 bits (of 3) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2585 ($ne).
+Removed top 5 bits (of 6) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2603 ($ne).
+Removed top 4 bits (of 7) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2669 ($ne).
+Removed top 1 bits (of 3) from port B of cell top_load_flash.$auto$simple.cc:200:make_patterns_logic$2673 ($ne).
+Removed top 1 bits (of 8) from port B of cell top_load_flash.$procmux$1521_CMP0 ($eq).
+Removed top 1 bits (of 8) from port B of cell top_load_flash.$procmux$1521_CMP1 ($eq).
+Removed top 1 bits (of 8) from port B of cell top_load_flash.$procmux$1522_CMP0 ($eq).
+Removed top 7 bits (of 8) from port B of cell top_load_flash.$flatten\link.$rtl/spi_byte_link.sv:47$eq$17 ($eq).
+Removed top 1 bits (of 4) from port B of cell top_load_flash.$flatten\link.$rtl/spi_byte_link.sv:22$eq$7 ($eq).
+Removed top 29 bits (of 32) from port B of cell top_load_flash.$flatten\operation.$rtl/flash_operation.sv:110$ge$587 ($ge).
+Removed top 10 bits (of 24) from port B of cell top_load_flash.$flatten\operation.$rtl/flash_operation.sv:77$eq$566 ($eq).
+Removed top 3 bits (of 24) from port B of cell top_load_flash.$flatten\operation.$rtl/flash_operation.sv:74$eq$560 ($eq).
+Removed top 3 bits (of 6) from port B of cell top_load_flash.$flatten\operation.$rtl/flash_operation.sv:30$sub$543 ($sub).
+Removed top 1 bits (of 6) from port Y of cell top_load_flash.$flatten\operation.$rtl/flash_operation.sv:30$sub$543 ($sub).
+Removed top 1 bits (of 6) from port A of cell top_load_flash.$flatten\operation.$rtl/flash_operation.sv:30$sub$543 ($sub).
+Removed top 1 bits (of 8) from mux cell top_load_flash.$flatten\operation.\engine.$procmux$1691 ($mux).
+Removed top 5 bits (of 8) from mux cell top_load_flash.$flatten\operation.$procmux$1380 ($mux).
+Removed top 5 bits (of 8) from mux cell top_load_flash.$flatten\operation.$procmux$1219 ($mux).
+Removed top 1 bits (of 4) from mux cell top_load_flash.$flatten\operation.$procmux$1131 ($mux).
+Removed top 1 bits (of 4) from mux cell top_load_flash.$flatten\operation.$procmux$1121 ($mux).
+Removed top 1 bits (of 4) from mux cell top_load_flash.$flatten\operation.$procmux$1114 ($mux).
+Removed top 1 bits (of 4) from mux cell top_load_flash.$flatten\operation.$procmux$1107 ($mux).
+Removed top 2 bits (of 4) from mux cell top_load_flash.$flatten\operation.$procmux$1100 ($mux).
+Removed top 3 bits (of 4) from port B of cell top_load_flash.$flatten\operation.$procmux$930_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell top_load_flash.$flatten\operation.$procmux$929_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell top_load_flash.$flatten\operation.$procmux$928_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell top_load_flash.$flatten\operation.$procmux$927_CMP0 ($eq).
+Removed top 5 bits (of 6) from port B of cell top_load_flash.$flatten\operation.$procmux$762_CMP0 ($eq).
+Removed top 4 bits (of 6) from port B of cell top_load_flash.$flatten\operation.$procmux$733_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell top_load_flash.$flatten\operation.$procmux$712_CMP0 ($eq).
+Removed top 4 bits (of 6) from port B of cell top_load_flash.$flatten\operation.$procmux$706_CMP0 ($eq).
+Removed top 7 bits (of 8) from mux cell top_load_flash.$flatten\operation.$rtl/flash_operation.sv:45$ternary$550 ($mux).
+Removed top 1 bits (of 8) from mux cell top_load_flash.$flatten\operation.\engine.$procmux$1686 ($mux).
+Removed top 1 bits (of 8) from mux cell top_load_flash.$flatten\operation.\engine.$procmux$1689 ($mux).
+Removed top 1 bits (of 8) from mux cell top_load_flash.$flatten\operation.\engine.$procmux$1684 ($mux).
+Removed top 1 bits (of 8) from mux cell top_load_flash.$flatten\operation.\engine.$procmux$1681 ($mux).
+Removed top 1 bits (of 8) from wire top_load_flash.$flatten\operation.\engine.$procmux$1684_Y.
+Removed top 1 bits (of 8) from wire top_load_flash.$flatten\operation.\engine.$procmux$1681_Y.
+Removed top 2 bits (of 4) from wire top_load_flash.$flatten\operation.$procmux$1100_Y.
+Removed top 1 bits (of 4) from wire top_load_flash.$flatten\operation.$procmux$1107_Y.
+Removed top 1 bits (of 4) from wire top_load_flash.$flatten\operation.$procmux$1110_Y.
+Removed top 1 bits (of 4) from wire top_load_flash.$flatten\operation.$procmux$1114_Y.
+Removed top 1 bits (of 4) from wire top_load_flash.$flatten\operation.$procmux$1131_Y.
+Removed top 5 bits (of 8) from wire top_load_flash.$flatten\operation.$procmux$1219_Y.
+Removed top 1 bits (of 8) from wire top_load_flash.$flatten\operation.\engine.$procmux$1691_Y.
+Removed top 1 bits (of 8) from wire top_load_flash.$flatten\operation.\engine.$procmux$1689_Y.
+Removed top 7 bits (of 8) from wire top_load_flash.$flatten\operation.$rtl/flash_operation.sv:45$ternary$550_Y.
+Removed top 5 bits (of 8) from wire top_load_flash.$flatten\operation.$3\tx[7:0].
+Removed top 1 bits (of 8) from wire top_load_flash.$flatten\operation.\engine.$procmux$1686_Y.
+
+5.15. Executing PEEPOPT pass (run peephole optimizers).
+
+5.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 0 unused cells and 13 unused wires.
+<suppressed ~1 debug messages>
+
+5.17. Executing SHARE pass (SAT-based resource sharing).
+Found 2 cells in module top_load_flash that may be considered for resource sharing.
+  Analyzing resource sharing options for $rtl/top_load_flash.sv:66$memrd$627$\data ($memrd):
+    Found 1 activation_patterns using ctrl signal { \link.tx_valid \state [8] }.
+    Found 1 candidates: $rtl/top_load_flash.sv:42$memrd$646$\data
+    Analyzing resource sharing with $rtl/top_load_flash.sv:42$memrd$646$\data ($memrd):
+      Found 1 activation_patterns using ctrl signal { \operation.operation [7] \operation.operation [2:0] \operation.byte_start $flatten\operation.$procmux$1009_CMP $flatten\operation.$procmux$1036_CMP $flatten\operation.$procmux$1357_CMP $flatten\operation.$procmux$1359_CMP \operation.engine.busy $auto$opt_reduce.cc:137:opt_pmux$1891 }.
+      Activation pattern for cell $rtl/top_load_flash.sv:66$memrd$627$\data: { \link.tx_valid \state [8] } = 2'11
+      Activation pattern for cell $rtl/top_load_flash.sv:42$memrd$646$\data: { \operation.operation [7] \operation.operation [2:0] \operation.byte_start $flatten\operation.$procmux$1009_CMP $flatten\operation.$procmux$1036_CMP $flatten\operation.$procmux$1357_CMP $flatten\operation.$procmux$1359_CMP \operation.engine.busy $auto$opt_reduce.cc:137:opt_pmux$1891 } = 11'00101000000
+      Size of SAT problem: 8 cells, 145 variables, 598 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \operation.operation [7] \operation.operation [2:0] \operation.byte_start $flatten\operation.$procmux$1009_CMP $flatten\operation.$procmux$1036_CMP $flatten\operation.$procmux$1357_CMP $flatten\operation.$procmux$1359_CMP \operation.engine.busy \link.tx_valid \state [8] $auto$opt_reduce.cc:137:opt_pmux$1891 } = 13'0010100000110
+  Analyzing resource sharing options for $rtl/top_load_flash.sv:42$memrd$646$\data ($memrd):
+    Found 1 activation_patterns using ctrl signal { \operation.operation [7] \operation.operation [2:0] \operation.byte_start $flatten\operation.$procmux$1009_CMP $flatten\operation.$procmux$1036_CMP $flatten\operation.$procmux$1357_CMP $flatten\operation.$procmux$1359_CMP \operation.engine.busy $auto$opt_reduce.cc:137:opt_pmux$1891 }.
+    No candidates found.
+
+5.18. Executing TECHMAP pass (map to technology primitives).
+
+5.18.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/cmp2lut.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/cmp2lut.v' to AST representation.
+Generating RTLIL representation for module `\_90_lut_cmp_'.
+Successfully finished Verilog frontend.
+
+5.18.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~59 debug messages>
+
+5.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.20. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.21. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\data'[0] in module `\top_load_flash':
+    no output FF found.
+Checking read port `\data'[1] in module `\top_load_flash':
+    FF found, but with a mux select that doesn't seem to correspond to transparency logic.
+Checking read port address `\data'[0] in module `\top_load_flash':
+    merged address FF to cell.
+Checking read port address `\data'[1] in module `\top_load_flash':
+    no address FF found.
+
+5.22. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module top_load_flash:
+  creating $macc model for $flatten\operation.\engine.$rtl/flash_byte.sv:31$add$27 ($add).
+  creating $macc model for $flatten\operation.\engine.$rtl/flash_byte.sv:24$add$22 ($add).
+  creating $macc model for $flatten\link.$rtl/spi_byte_link.sv:56$add$19 ($add).
+  creating $macc model for $flatten\operation.$rtl/flash_operation.sv:30$sub$543 ($sub).
+  creating $macc model for $flatten\operation.$rtl/flash_operation.sv:73$add$558 ($add).
+  creating $macc model for $flatten\operation.$rtl/flash_operation.sv:83$add$568 ($add).
+  creating $macc model for $flatten\operation.$rtl/flash_operation.sv:85$add$571 ($add).
+  creating $macc model for $rtl/top_load_flash.sv:110$add$645 ($add).
+  created 0 $alu and 0 $macc cells.
+
+5.23. Executing MACCMAP pass (map $macc cells).
+
+5.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.25. Executing WREDUCE pass (reducing word size of cells).
+
+5.26. Executing TECHMAP pass (map to technology primitives).
+
+5.26.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/mul2dsp.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/mul2dsp.v' to AST representation.
+Generating RTLIL representation for module `\_80_mul'.
+Generating RTLIL representation for module `\_90_soft_mul'.
+Successfully finished Verilog frontend.
+
+5.26.2. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/dsp_map.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/dsp_map.v' to AST representation.
+Generating RTLIL representation for module `$__MUL16X16'.
+Successfully finished Verilog frontend.
+
+5.26.3. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~5 debug messages>
+
+5.27. Executing OPT_EXPR pass (perform const folding).
+
+5.28. Executing WREDUCE pass (reducing word size of cells).
+
+5.29. Executing ICE40_DSP pass (map multipliers).
+
+5.30. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module top_load_flash:
+  creating $macc model for $flatten\operation.\engine.$rtl/flash_byte.sv:31$add$27 ($add).
+  creating $macc model for $flatten\operation.\engine.$rtl/flash_byte.sv:24$add$22 ($add).
+  creating $macc model for $flatten\link.$rtl/spi_byte_link.sv:56$add$19 ($add).
+  creating $macc model for $flatten\operation.$rtl/flash_operation.sv:30$sub$543 ($sub).
+  creating $macc model for $flatten\operation.$rtl/flash_operation.sv:73$add$558 ($add).
+  creating $macc model for $flatten\operation.$rtl/flash_operation.sv:83$add$568 ($add).
+  creating $macc model for $flatten\operation.$rtl/flash_operation.sv:85$add$571 ($add).
+  creating $macc model for $rtl/top_load_flash.sv:110$add$645 ($add).
+  creating $alu model for $macc $rtl/top_load_flash.sv:110$add$645.
+  creating $alu model for $macc $flatten\operation.$rtl/flash_operation.sv:85$add$571.
+  creating $alu model for $macc $flatten\operation.$rtl/flash_operation.sv:83$add$568.
+  creating $alu model for $macc $flatten\operation.$rtl/flash_operation.sv:73$add$558.
+  creating $alu model for $macc $flatten\operation.$rtl/flash_operation.sv:30$sub$543.
+  creating $alu model for $macc $flatten\link.$rtl/spi_byte_link.sv:56$add$19.
+  creating $alu model for $macc $flatten\operation.\engine.$rtl/flash_byte.sv:24$add$22.
+  creating $alu model for $macc $flatten\operation.\engine.$rtl/flash_byte.sv:31$add$27.
+  creating $alu model for $flatten\operation.$rtl/flash_operation.sv:110$ge$587 ($ge): new $alu
+  creating $alu model for $rtl/top_load_flash.sv:88$gt$637 ($gt): new $alu
+  creating $alu cell for $rtl/top_load_flash.sv:88$gt$637: $auto$alumacc.cc:578:replace_alu$2708
+  creating $alu cell for $flatten\operation.$rtl/flash_operation.sv:110$ge$587: $auto$alumacc.cc:578:replace_alu$2719
+  creating $alu cell for $flatten\operation.\engine.$rtl/flash_byte.sv:31$add$27: $auto$alumacc.cc:578:replace_alu$2732
+  creating $alu cell for $flatten\operation.\engine.$rtl/flash_byte.sv:24$add$22: $auto$alumacc.cc:578:replace_alu$2735
+  creating $alu cell for $flatten\link.$rtl/spi_byte_link.sv:56$add$19: $auto$alumacc.cc:578:replace_alu$2738
+  creating $alu cell for $flatten\operation.$rtl/flash_operation.sv:30$sub$543: $auto$alumacc.cc:578:replace_alu$2741
+  creating $alu cell for $flatten\operation.$rtl/flash_operation.sv:73$add$558: $auto$alumacc.cc:578:replace_alu$2744
+  creating $alu cell for $flatten\operation.$rtl/flash_operation.sv:83$add$568: $auto$alumacc.cc:578:replace_alu$2747
+  creating $alu cell for $flatten\operation.$rtl/flash_operation.sv:85$add$571: $auto$alumacc.cc:578:replace_alu$2750
+  creating $alu cell for $rtl/top_load_flash.sv:110$add$645: $auto$alumacc.cc:578:replace_alu$2753
+  created 10 $alu and 0 $macc cells.
+
+5.31. Executing OPT pass (performing simple optimizations).
+
+5.31.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~1 debug messages>
+
+5.31.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 536 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.31.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~226 debug messages>
+
+5.31.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+Performed a total of 0 changes.
+
+5.31.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 536 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.31.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.31.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+5.31.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.31.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.31.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~226 debug messages>
+
+5.31.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+Performed a total of 0 changes.
+
+5.31.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 536 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.31.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.31.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.31.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.31.16. Finished fast OPT passes. (There is nothing left to do.)
+
+5.32. Executing MEMORY pass.
+
+5.32.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+5.32.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+5.32.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing top_load_flash.data write port 0.
+  Analyzing top_load_flash.data write port 1.
+
+5.32.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+5.32.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\data'[1] in module `\top_load_flash':
+    FF found, but with a mux select that doesn't seem to correspond to transparency logic.
+Checking read port address `\data'[1] in module `\top_load_flash':
+    no address FF found.
+
+5.32.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.32.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+Consolidating read ports of memory top_load_flash.data by address:
+Consolidating write ports of memory top_load_flash.data by address:
+Consolidating write ports of memory top_load_flash.data using sat-based resource sharing:
+  Checking group clocked with posedge \clk, width 8: ports 0, 1.
+  Common input cone for all EN signals: 4 cells.
+  Size of unconstrained SAT problem: 42 variables, 248 clauses
+  Merging port 1 into port 0.
+
+5.32.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+5.32.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.32.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.33. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.34. Executing MEMORY_LIBMAP pass (mapping memories to cells).
+using FF mapping for memory top_load_flash.data
+<suppressed ~22 debug messages>
+
+5.35. Executing TECHMAP pass (map to technology primitives).
+
+5.35.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/brams_map.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/brams_map.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_RAM4K_'.
+Successfully finished Verilog frontend.
+
+5.35.2. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/spram_map.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/spram_map.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_SPRAM_'.
+Successfully finished Verilog frontend.
+
+5.35.3. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+5.36. Executing ICE40_BRAMINIT pass.
+
+5.37. Executing OPT pass (performing simple optimizations).
+
+5.37.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~103 debug messages>
+
+5.37.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 455 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 451 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+5.37.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.37.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 0 unused cells and 92 unused wires.
+<suppressed ~1 debug messages>
+
+5.37.5. Finished fast OPT passes.
+
+5.38. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \data in module \top_load_flash:
+  created 32 $dff cells and 0 static cells of width 8.
+Extracted addr FF from read port 0 of top_load_flash.data: $\data$rdreg[0]
+  read interface: 1 $dff and 62 $mux cells.
+  write interface: 32 write mux blocks.
+
+5.39. Executing OPT pass (performing simple optimizations).
+
+5.39.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~10 debug messages>
+
+5.39.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 662 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.39.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $auto$memory_share.cc:454:consolidate_wr_using_sat$2765: $0$memwr$\data$rtl/top_load_flash.sv:53$591_EN[7:0]$614 [0] -> 1'1
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~348 debug messages>
+
+5.39.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1306: { $auto$opt_reduce.cc:137:opt_pmux$3289 \operation.operation [4] }
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1121:
+      Old ports: A=3'011, B=3'101, Y=$auto$wreduce.cc:514:run$2688 [2:0]
+      New ports: A=2'01, B=2'10, Y=$auto$wreduce.cc:514:run$2688 [2:1]
+      New connections: $auto$wreduce.cc:514:run$2688 [0] = 1'1
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1114:
+      Old ports: A=3'101, B=3'000, Y=$auto$wreduce.cc:514:run$2689 [2:0]
+      New ports: A=1'1, B=1'0, Y=$auto$wreduce.cc:514:run$2689 [0]
+      New connections: $auto$wreduce.cc:514:run$2689 [2:1] = { $auto$wreduce.cc:514:run$2689 [0] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1124:
+      Old ports: A={ 1'0 $auto$wreduce.cc:514:run$2688 [2:0] }, B=4'0000, Y=$flatten\operation.$procmux$1124_Y
+      New ports: A=$auto$wreduce.cc:514:run$2688 [2:0], B=3'000, Y=$flatten\operation.$procmux$1124_Y [2:0]
+      New connections: $flatten\operation.$procmux$1124_Y [3] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1380:
+      Old ports: A=3'000, B=3'101, Y=$auto$wreduce.cc:514:run$2695 [2:0]
+      New ports: A=1'0, B=1'1, Y=$auto$wreduce.cc:514:run$2695 [0]
+      New connections: $auto$wreduce.cc:514:run$2695 [2:1] = { $auto$wreduce.cc:514:run$2695 [0] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1116:
+      Old ports: A=4'0011, B={ 1'0 $auto$wreduce.cc:514:run$2689 [2:0] }, Y=$flatten\operation.$procmux$1116_Y
+      New ports: A=3'011, B=$auto$wreduce.cc:514:run$2689 [2:0], Y=$flatten\operation.$procmux$1116_Y [2:0]
+      New connections: $flatten\operation.$procmux$1116_Y [3] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1389:
+      Old ports: A=8'00000000, B=8'10011111, Y=$flatten\operation.$2\tx[7:0]
+      New ports: A=1'0, B=1'1, Y=$flatten\operation.$2\tx[7:0] [0]
+      New connections: $flatten\operation.$2\tx[7:0] [7:1] = { $flatten\operation.$2\tx[7:0] [0] 2'00 $flatten\operation.$2\tx[7:0] [0] $flatten\operation.$2\tx[7:0] [0] $flatten\operation.$2\tx[7:0] [0] $flatten\operation.$2\tx[7:0] [0] }
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1131:
+      Old ports: A=3'101, B=3'000, Y=$auto$wreduce.cc:514:run$2690 [2:0]
+      New ports: A=1'1, B=1'0, Y=$auto$wreduce.cc:514:run$2690 [0]
+      New connections: $auto$wreduce.cc:514:run$2690 [2:1] = { $auto$wreduce.cc:514:run$2690 [0] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1133:
+      Old ports: A=4'0011, B={ 1'0 $auto$wreduce.cc:514:run$2690 [2:0] }, Y=$flatten\operation.$procmux$1133_Y
+      New ports: A=3'011, B=$auto$wreduce.cc:514:run$2690 [2:0], Y=$flatten\operation.$procmux$1133_Y [2:0]
+      New connections: $flatten\operation.$procmux$1133_Y [3] = 1'0
+    New ctrl vector for $pmux cell $procmux$1564: $auto$opt_reduce.cc:137:opt_pmux$3291
+    Consolidated identical input bits for $pmux cell $flatten\operation.$procmux$1188:
+      Old ports: A=8'00000001, B=24'000000100000001100000000, Y=$flatten\operation.$procmux$1188_Y
+      New ports: A=2'01, B=6'101100, Y=$flatten\operation.$procmux$1188_Y [1:0]
+      New connections: $flatten\operation.$procmux$1188_Y [7:2] = 6'000000
+    Consolidated identical input bits for $pmux cell $flatten\operation.$procmux$1230:
+      Old ports: A=1'0, B=3'000, Y=$flatten\operation.$procmux$1230_Y
+      New connections: $flatten\operation.$procmux$1230_Y = 1'0
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$944: $auto$opt_reduce.cc:137:opt_pmux$3293
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1100:
+      Old ports: A=2'11, B=2'00, Y=$auto$wreduce.cc:514:run$2686 [1:0]
+      New ports: A=1'1, B=1'0, Y=$auto$wreduce.cc:514:run$2686 [0]
+      New connections: $auto$wreduce.cc:514:run$2686 [1] = $auto$wreduce.cc:514:run$2686 [0]
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1102:
+      Old ports: A=4'0011, B={ 2'00 $auto$wreduce.cc:514:run$2686 [1:0] }, Y=$flatten\operation.$procmux$1102_Y
+      New ports: A=2'11, B=$auto$wreduce.cc:514:run$2686 [1:0], Y=$flatten\operation.$procmux$1102_Y [1:0]
+      New connections: $flatten\operation.$procmux$1102_Y [3:2] = 2'00
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1138: { $flatten\operation.$procmux$1041_CMP $auto$opt_reduce.cc:137:opt_pmux$3295 \operation.byte_start $flatten\operation.$procmux$1145_CMP $flatten\operation.$procmux$1151_CMP }
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1107:
+      Old ports: A=3'011, B=3'101, Y=$auto$wreduce.cc:514:run$2687 [2:0]
+      New ports: A=2'01, B=2'10, Y=$auto$wreduce.cc:514:run$2687 [2:1]
+      New connections: $auto$wreduce.cc:514:run$2687 [0] = 1'1
+  Optimizing cells in module \top_load_flash.
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1126:
+      Old ports: A=4'0011, B=$flatten\operation.$procmux$1124_Y, Y=$flatten\operation.$procmux$1126_Y
+      New ports: A=3'011, B=$flatten\operation.$procmux$1124_Y [2:0], Y=$flatten\operation.$procmux$1126_Y [2:0]
+      New connections: $flatten\operation.$procmux$1126_Y [3] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1211:
+      Old ports: A=8'00000100, B=$flatten\operation.$procmux$1188_Y, Y=$flatten\operation.$procmux$1211_Y
+      New ports: A=3'100, B={ 1'0 $flatten\operation.$procmux$1188_Y [1:0] }, Y=$flatten\operation.$procmux$1211_Y [2:0]
+      New connections: $flatten\operation.$procmux$1211_Y [7:3] = 5'00000
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$1102:
+      Old ports: A=2'11, B=$auto$wreduce.cc:514:run$2686 [1:0], Y=$flatten\operation.$procmux$1102_Y [1:0]
+      New ports: A=1'1, B=$auto$wreduce.cc:514:run$2686 [0], Y=$flatten\operation.$procmux$1102_Y [0]
+      New connections: $flatten\operation.$procmux$1102_Y [1] = $flatten\operation.$procmux$1102_Y [0]
+    New ctrl vector for $pmux cell $flatten\operation.$procmux$1253: $flatten\operation.$procmux$1044_CMP
+  Optimizing cells in module \top_load_flash.
+    Consolidated identical input bits for $pmux cell $flatten\operation.$procmux$1104:
+      Old ports: A=4'0011, B={ $flatten\operation.$procmux$1102_Y 1'0 $auto$wreduce.cc:514:run$2687 [2:0] 1'0 $auto$wreduce.cc:514:run$2688 [2:0] $flatten\operation.$procmux$1116_Y 4'0101 $flatten\operation.$procmux$1126_Y $flatten\operation.$procmux$1133_Y }, Y=$flatten\operation.$procmux$1104_Y
+      New ports: A=3'011, B={ 1'0 $flatten\operation.$procmux$1102_Y [0] $flatten\operation.$procmux$1102_Y [0] $auto$wreduce.cc:514:run$2687 [2:1] 1'1 $auto$wreduce.cc:514:run$2688 [2:1] 1'1 $flatten\operation.$procmux$1116_Y [2:0] 3'101 $flatten\operation.$procmux$1126_Y [2:0] $flatten\operation.$procmux$1133_Y [2:0] }, Y=$flatten\operation.$procmux$1104_Y [2:0]
+      New connections: $flatten\operation.$procmux$1104_Y [3] = 1'0
+  Optimizing cells in module \top_load_flash.
+    Consolidated identical input bits for $pmux cell $flatten\operation.$procmux$1138:
+      Old ports: A=4'0000, B={ $flatten\operation.$procmux$1104_Y 16'0010010000110001 }, Y=$flatten\operation.$procmux$1138_Y
+      New ports: A=3'000, B={ $flatten\operation.$procmux$1104_Y [2:0] 12'010100011001 }, Y=$flatten\operation.$procmux$1138_Y [2:0]
+      New connections: $flatten\operation.$procmux$1138_Y [3] = 1'0
+  Optimizing cells in module \top_load_flash.
+Performed a total of 23 changes.
+
+5.39.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 665 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 664 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+5.39.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:337:slice$2448 ($sdffe) from module top_load_flash (D = $flatten\operation.$procmux$974_Y, Q = \operation.gap_count).
+Adding SRST signal on $\data$rdreg[0] ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2702, Q = $\data$rdreg[0]$q, rval = 5'00000).
+Setting constant 0-bit at position 2 on $auto$ff.cc:337:slice$2556 ($sdffe) from module top_load_flash.
+Setting constant 0-bit at position 3 on $auto$ff.cc:337:slice$2556 ($sdffe) from module top_load_flash.
+Setting constant 0-bit at position 4 on $auto$ff.cc:337:slice$2556 ($sdffe) from module top_load_flash.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$2556 ($sdffe) from module top_load_flash.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$2556 ($sdffe) from module top_load_flash.
+Setting constant 0-bit at position 3 on $auto$ff.cc:337:slice$2493 ($sdffe) from module top_load_flash.
+
+5.39.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 1 unused cells and 100 unused wires.
+<suppressed ~2 debug messages>
+
+5.39.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~2 debug messages>
+
+5.39.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.39.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~341 debug messages>
+
+5.39.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+    New input vector for $reduce_and cell $auto$simple.cc:217:make_patterns_logic$3300: { $auto$simple.cc:199:make_patterns_logic$3297 $auto$rtlil.cc:3201:Not$2472 $auto$simple.cc:199:make_patterns_logic$2469 $auto$simple.cc:199:make_patterns_logic$2467 $auto$simple.cc:199:make_patterns_logic$2465 $auto$simple.cc:199:make_patterns_logic$2463 $auto$simple.cc:199:make_patterns_logic$2461 $auto$simple.cc:199:make_patterns_logic$2459 $auto$simple.cc:199:make_patterns_logic$2457 $auto$simple.cc:199:make_patterns_logic$2455 $auto$simple.cc:199:make_patterns_logic$2453 $auto$simple.cc:199:make_patterns_logic$2451 $auto$simple.cc:199:make_patterns_logic$2449 }
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$946:
+      Old ports: A=7'x, B=7'0000000, Y=$flatten\operation.$procmux$946_Y
+      New ports: A=1'x, B=1'0, Y=$flatten\operation.$procmux$946_Y [0]
+      New connections: $flatten\operation.$procmux$946_Y [6:1] = { $flatten\operation.$procmux$946_Y [0] $flatten\operation.$procmux$946_Y [0] $flatten\operation.$procmux$946_Y [0] $flatten\operation.$procmux$946_Y [0] $flatten\operation.$procmux$946_Y [0] $flatten\operation.$procmux$946_Y [0] }
+  Optimizing cells in module \top_load_flash.
+    Consolidated identical input bits for $mux cell $flatten\operation.$procmux$944:
+      Old ports: A=7'0000000, B=$flatten\operation.$procmux$946_Y, Y=$flatten\operation.$procmux$944_Y
+      New ports: A=1'0, B=$flatten\operation.$procmux$946_Y [0], Y=$flatten\operation.$procmux$944_Y [0]
+      New connections: $flatten\operation.$procmux$944_Y [6:1] = { $flatten\operation.$procmux$944_Y [0] $flatten\operation.$procmux$944_Y [0] $flatten\operation.$procmux$944_Y [0] $flatten\operation.$procmux$944_Y [0] $flatten\operation.$procmux$944_Y [0] $flatten\operation.$procmux$944_Y [0] }
+  Optimizing cells in module \top_load_flash.
+Performed a total of 3 changes.
+
+5.39.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 665 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.39.13. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\data[0]$2794 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[0]).
+Adding EN signal on $memory\data[1]$2796 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[1]).
+Adding EN signal on $memory\data[2]$2798 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[2]).
+Adding EN signal on $memory\data[3]$2800 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[3]).
+Adding EN signal on $memory\data[4]$2802 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[4]).
+Adding EN signal on $memory\data[5]$2804 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[5]).
+Adding EN signal on $memory\data[6]$2806 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[6]).
+Adding EN signal on $memory\data[7]$2808 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[7]).
+Adding EN signal on $memory\data[8]$2810 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[8]).
+Adding EN signal on $memory\data[9]$2812 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[9]).
+Adding EN signal on $memory\data[10]$2814 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[10]).
+Adding EN signal on $memory\data[11]$2816 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[11]).
+Adding EN signal on $memory\data[12]$2818 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[12]).
+Adding EN signal on $memory\data[13]$2820 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[13]).
+Adding EN signal on $memory\data[14]$2822 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[14]).
+Adding EN signal on $memory\data[15]$2824 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[15]).
+Adding EN signal on $memory\data[16]$2826 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[16]).
+Adding EN signal on $memory\data[17]$2828 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[17]).
+Adding EN signal on $memory\data[18]$2830 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[18]).
+Adding EN signal on $memory\data[19]$2832 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[19]).
+Adding EN signal on $memory\data[20]$2834 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[20]).
+Adding EN signal on $memory\data[21]$2836 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[21]).
+Adding EN signal on $memory\data[22]$2838 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[22]).
+Adding EN signal on $memory\data[23]$2840 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[23]).
+Adding EN signal on $memory\data[24]$2842 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[24]).
+Adding EN signal on $memory\data[25]$2844 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[25]).
+Adding EN signal on $memory\data[26]$2846 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[26]).
+Adding EN signal on $memory\data[27]$2848 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[27]).
+Adding EN signal on $memory\data[28]$2850 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[28]).
+Adding EN signal on $memory\data[29]$2852 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[29]).
+Adding EN signal on $memory\data[30]$2854 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[30]).
+Adding EN signal on $memory\data[31]$2856 ($dff) from module top_load_flash (D = $auto$rtlil.cc:3337:Mux$2763, Q = \data[31]).
+Setting constant 0-bit at position 3 on $auto$ff.cc:337:slice$2342 ($sdffe) from module top_load_flash.
+Setting constant 0-bit at position 4 on $auto$ff.cc:337:slice$2342 ($sdffe) from module top_load_flash.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$2342 ($sdffe) from module top_load_flash.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$2342 ($sdffe) from module top_load_flash.
+Setting constant 0-bit at position 7 on $auto$ff.cc:337:slice$2342 ($sdffe) from module top_load_flash.
+
+5.39.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 33 unused cells and 33 unused wires.
+<suppressed ~34 debug messages>
+
+5.39.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~1 debug messages>
+
+5.39.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.39.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~245 debug messages>
+
+5.39.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+Performed a total of 0 changes.
+
+5.39.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 632 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.39.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.39.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.39.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.39.23. Finished fast OPT passes. (There is nothing left to do.)
+
+5.40. Executing ICE40_WRAPCARRY pass (wrap carries).
+
+5.41. Executing TECHMAP pass (map to technology primitives).
+
+5.41.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+5.41.2. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v' to AST representation.
+Generating RTLIL representation for module `\_80_ice40_alu'.
+Successfully finished Verilog frontend.
+
+5.41.3. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$50421b562f8eb1318d93ca56f0d931d9bef85d75\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$8742280fdebca84e1c87f2a86ed84f62d558f4cc\_80_ice40_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_80_ice40_alu for cells of type $alu.
+Using template $paramod$175e67c02b86e96b1288b9dc100122520d7240d8\_90_alu for cells of type $alu.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_80_ice40_alu for cells of type $alu.
+Using template $paramod$b8c0a997bce700f23568a5ada79cc6781d1f5ca0\_80_ice40_alu for cells of type $alu.
+Using template $paramod$79aa992f2eb7f354d4aaf651790713cf239111fa\_80_ice40_alu for cells of type $alu.
+Using template $paramod$103b4016182df467cceab67bcf3e18e6361ec0fd\_80_ice40_alu for cells of type $alu.
+Using template $paramod$32efbfac1c4dc57230cf86180788fdfd12e3b511\_80_ice40_alu for cells of type $alu.
+Using template $paramod$672a140277c71df8314410f22acc08d55222c3c7\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $tribuf.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $pmux.
+Using template $paramod$constmap:8876c1e1fa289f4793438d4e34d232728e6a9746$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx for cells of type $shiftx.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1203 debug messages>
+
+5.42. Executing OPT pass (performing simple optimizations).
+
+5.42.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~1062 debug messages>
+
+5.42.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 2833 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 2558 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 2508 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 2501 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~996 debug messages>
+Removed a total of 332 cells.
+
+5.42.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.42.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 30 unused cells and 923 unused wires.
+<suppressed ~31 debug messages>
+
+5.42.5. Finished fast OPT passes.
+
+5.43. Executing ICE40_OPT pass (performing simple optimizations).
+
+5.43.1. Running ICE40 specific optimizations.
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top_load_flash.$auto$alumacc.cc:578:replace_alu$2753.slice[0].carry: CO=\index [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top_load_flash.$auto$alumacc.cc:578:replace_alu$2750.slice[0].carry: CO=\operation.idx [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top_load_flash.$auto$alumacc.cc:578:replace_alu$2747.slice[0].carry: CO=\operation.gap_count [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top_load_flash.$auto$alumacc.cc:578:replace_alu$2744.slice[0].carry: CO=\operation.timer [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top_load_flash.$auto$alumacc.cc:578:replace_alu$2741.slice[0].carry: CO=\operation.idx [2]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top_load_flash.$auto$alumacc.cc:578:replace_alu$2738.slice[0].carry: CO=\link.index [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top_load_flash.$auto$alumacc.cc:578:replace_alu$2732.slice[0].carry: CO=\operation.engine.bit_index [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top_load_flash.$auto$alumacc.cc:578:replace_alu$2719.slice[0].carry: CO=\operation.idx [2]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top_load_flash.$auto$alumacc.cc:578:replace_alu$2708.slice[0].carry: CO=\link.rx_data [0]
+
+5.43.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~2 debug messages>
+
+5.43.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 2469 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 2468 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+5.43.4. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.43.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 1 unused cells and 2 unused wires.
+<suppressed ~2 debug messages>
+
+5.43.6. Rerunning OPT passes. (Removed registers in this run.)
+
+5.43.7. Running ICE40 specific optimizations.
+
+5.43.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.43.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 2467 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.43.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.43.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.43.12. Finished OPT passes. (There is nothing left to do.)
+
+5.44. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+
+5.45. Executing TECHMAP pass (map to technology primitives).
+
+5.45.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/ff_map.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/ff_map.v' to AST representation.
+Generating RTLIL representation for module `$_DFF_N_'.
+Generating RTLIL representation for module `$_DFF_P_'.
+Generating RTLIL representation for module `$_DFFE_NP_'.
+Generating RTLIL representation for module `$_DFFE_PP_'.
+Generating RTLIL representation for module `$_DFF_NP0_'.
+Generating RTLIL representation for module `$_DFF_NP1_'.
+Generating RTLIL representation for module `$_DFF_PP0_'.
+Generating RTLIL representation for module `$_DFF_PP1_'.
+Generating RTLIL representation for module `$_DFFE_NP0P_'.
+Generating RTLIL representation for module `$_DFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFF_NP0_'.
+Generating RTLIL representation for module `$_SDFF_NP1_'.
+Generating RTLIL representation for module `$_SDFF_PP0_'.
+Generating RTLIL representation for module `$_SDFF_PP1_'.
+Generating RTLIL representation for module `$_SDFFCE_NP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_NP1P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP1P_'.
+Successfully finished Verilog frontend.
+
+5.45.2. Continuing TECHMAP pass.
+Using template $_SDFFCE_PP0P_ for cells of type $_SDFFCE_PP0P_.
+Using template $_SDFF_PP0_ for cells of type $_SDFF_PP0_.
+Using template $_DFF_P_ for cells of type $_DFF_P_.
+Using template $_SDFFCE_PP1P_ for cells of type $_SDFFCE_PP1P_.
+Using template $_DFFE_PP_ for cells of type $_DFFE_PP_.
+No more expansions possible.
+<suppressed ~483 debug messages>
+
+5.46. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.47. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping top_load_flash.$auto$alumacc.cc:578:replace_alu$2732.slice[0].carry ($lut).
+Mapping top_load_flash.$auto$alumacc.cc:578:replace_alu$2738.slice[0].carry ($lut).
+Mapping top_load_flash.$auto$alumacc.cc:578:replace_alu$2741.slice[0].carry ($lut).
+Mapping top_load_flash.$auto$alumacc.cc:578:replace_alu$2744.slice[0].carry ($lut).
+Mapping top_load_flash.$auto$alumacc.cc:578:replace_alu$2747.slice[0].carry ($lut).
+Mapping top_load_flash.$auto$alumacc.cc:578:replace_alu$2750.slice[0].carry ($lut).
+Mapping top_load_flash.$auto$alumacc.cc:578:replace_alu$2753.slice[0].carry ($lut).
+
+5.48. Executing ICE40_OPT pass (performing simple optimizations).
+
+5.48.1. Running ICE40 specific optimizations.
+
+5.48.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~211 debug messages>
+
+5.48.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 2673 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 2483 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~570 debug messages>
+Removed a total of 190 cells.
+
+5.48.4. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.48.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 0 unused cells and 2613 unused wires.
+<suppressed ~1 debug messages>
+
+5.48.6. Rerunning OPT passes. (Removed registers in this run.)
+
+5.48.7. Running ICE40 specific optimizations.
+
+5.48.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.48.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 2483 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.48.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.48.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.48.12. Finished OPT passes. (There is nothing left to do.)
+
+5.49. Executing CHECK pass (checking for obvious problems).
+Checking module top_load_flash...
+Found and reported 0 problems.
+
+5.50. Executing TECHMAP pass (map to technology primitives).
+
+5.50.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/latches_map.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/latches_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Successfully finished Verilog frontend.
+
+5.50.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+5.51. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_CARRY_WRAPPER'.
+Successfully finished Verilog frontend.
+
+5.52. Executing ABC9 pass.
+
+5.52.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+5.52.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+5.52.3. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module top_load_flash.
+Found 0 SCCs.
+
+5.52.4. Executing ABC9_OPS pass (helper functions for ABC9).
+
+5.52.5. Executing TECHMAP pass (map to technology primitives).
+
+5.52.5.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+5.52.5.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~130 debug messages>
+
+5.52.6. Executing OPT pass (performing simple optimizations).
+
+5.52.6.1. Executing OPT_EXPR pass (perform const folding).
+
+5.52.6.2. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+5.52.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Removed 0 multiplexer ports.
+
+5.52.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+Performed a total of 0 changes.
+
+5.52.6.5. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+5.52.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.52.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+
+5.52.6.8. Executing OPT_EXPR pass (perform const folding).
+
+5.52.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+5.52.7. Executing TECHMAP pass (map to technology primitives).
+
+5.52.7.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/abc9_map.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/abc9_map.v' to AST representation.
+Lexer warning: The SystemVerilog keyword `bit' (at /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/abc9_map.v:35) is not recognized unless read_verilog is called with -sv!
+Generating RTLIL representation for module `$__ABC9_BARRIER_MAP'.
+Successfully finished Verilog frontend.
+
+5.52.7.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+5.52.8. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/abc9_model.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ABC9_DELAY'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__DFF_N__$abc9_flop'.
+Generating RTLIL representation for module `$__DFF_P__$abc9_flop'.
+Successfully finished Verilog frontend.
+
+5.52.9. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~636 debug messages>
+
+5.52.10. Executing ABC9_OPS pass (helper functions for ABC9).
+
+5.52.11. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~2 debug messages>
+
+5.52.12. Executing TECHMAP pass (map to technology primitives).
+
+5.52.12.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+5.52.12.2. Continuing TECHMAP pass.
+Using template $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 for cells of type $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1.
+Using template $paramod\SB_LUT4\LUT_INIT=16'0110100110010110 for cells of type SB_LUT4.
+Using template SB_CARRY for cells of type SB_CARRY.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+No more expansions possible.
+<suppressed ~151 debug messages>
+
+5.52.13. Executing OPT pass (performing simple optimizations).
+
+5.52.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+<suppressed ~4 debug messages>
+
+5.52.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 30 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 20 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Computing hashes of 18 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+<suppressed ~29 debug messages>
+Removed a total of 12 cells.
+
+5.52.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.52.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+Performed a total of 0 changes.
+
+5.52.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 18 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.52.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.52.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+Removed 0 unused cells and 24 unused wires.
+<suppressed ~1 debug messages>
+
+5.52.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.52.13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.52.13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top_load_flash..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.52.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top_load_flash.
+Performed a total of 0 changes.
+
+5.52.13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top_load_flash'.
+Computing hashes of 18 cells of `\top_load_flash'.
+Finding duplicate cells in `\top_load_flash'.
+Removed a total of 0 cells.
+
+5.52.13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.52.13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_load_flash..
+
+5.52.13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top_load_flash.
+
+5.52.13.16. Finished fast OPT passes. (There is nothing left to do.)
+
+5.52.14. Executing AIGMAP pass (map logic to AIG).
+Module top_load_flash: replaced 1329 cells with 7448 new cells, skipped 1788 cells.
+  replaced 4 cell types:
+     712 $_MUX_
+       7 $_ORNOT_
+     609 $_OR_
+       1 $_XOR_
+  not replaced 12 cell types:
+     445 $_AND_
+     186 $_NOT_
+       4 $_TBUF_
+       3 $scopeinfo
+      55 $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1
+     173 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000011001011
+     461 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000000010101
+      32 SB_DFF
+     256 SB_DFFE
+      44 SB_DFFSR
+     128 SB_DFFESR
+       1 SB_DFFESS
+
+5.52.14.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+5.52.14.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+5.52.14.3. Executing XAIGER2 backend.
+<suppressed ~2318 debug messages>
+Extracted 4302 AND gates and 0 wires from module `top_load_flash' to a netlist network with 1210 inputs and 2401 outputs.
+
+5.52.14.4. Executing ABC9_EXE pass (technology mapping using ABC9).
+
+5.52.14.5. Executing ABC9.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_lut <abc-temp-dir>/input.lut 
+ABC: + read_box <abc-temp-dir>/input.box 
+ABC: + &read <abc-temp-dir>/input.xaig 
+ABC: + &ps 
+ABC: <abc-temp-dir>/input : i/o =    466/   1492  and =    3068  lev =   17 (2.33)  mem = 0.09 MB  box = 689  bb = 634
+ABC: + &scorr 
+ABC: Warning: The network is combinational.
+ABC: + &sweep 
+ABC: + &dc2 
+ABC: + &dch -f -r 
+ABC: + &ps 
+ABC: <abc-temp-dir>/input : i/o =    466/   1492  and =    3819  lev =   15 (2.09)  mem = 0.10 MB  ch =  543  box = 680  bb = 634
+ABC: cst =       0  cls =    474  lit =     543  unused =    3994  proof =     0
+ABC: Warning: AIG with boxes has internal fanout in 0 complex flops and 1 carries.
+ABC: + &if -W 250 -v 
+ABC: K = 4. Memory (bytes): Truth =    0. Cut =   64. Obj =  144. Set =  672. CutMin = no
+ABC: Node =    3819.  Ch =   474.  Total mem =    1.12 MB. Peak cut mem =    0.06 MB.
+ABC: P:  Del = 3780.00.  Ar =    1072.0.  Edge =     3844.  Cut =    19110.  T =     0.00 sec
+ABC: P:  Del = 3780.00.  Ar =    1057.0.  Edge =     3801.  Cut =    18530.  T =     0.00 sec
+ABC: P:  Del = 3780.00.  Ar =     991.0.  Edge =     3458.  Cut =    19540.  T =     0.00 sec
+ABC: F:  Del = 3780.00.  Ar =     903.0.  Edge =     3253.  Cut =    18366.  T =     0.00 sec
+ABC: A:  Del = 3780.00.  Ar =     896.0.  Edge =     3086.  Cut =    17661.  T =     0.01 sec
+ABC: A:  Del = 3780.00.  Ar =     894.0.  Edge =     3076.  Cut =    17544.  T =     0.01 sec
+ABC: Total time =     0.03 sec
+ABC: + &write -n <abc-temp-dir>/output.aig 
+ABC: + &mfs 
+ABC: + &ps -l 
+ABC: <abc-temp-dir>/input : i/o =    466/   1492  and =    2525  lev =   15 (2.11)  mem = 0.08 MB  box = 680  bb = 634
+ABC: Mapping (K=4)  :  lut =    891  edge =    3060  lev =    6 (1.39)  levB =   25  mem = 0.04 MB
+ABC: LUT = 891 : 2=153 17.2 %  3=198 22.2 %  4=540 60.6 %  Ave = 3.43
+ABC: Warning: AIG with boxes has internal fanout in 0 complex flops and 1 carries.
+ABC: + &write -n <abc-temp-dir>/output.aig 
+ABC: + &verify 
+ABC: Networks are equivalent.  Time =     0.10 sec
+ABC: + time 
+ABC: elapse: 0.48 seconds, total: 0.48 seconds
+
+5.52.14.6. Executing AIGER frontend.
+<suppressed ~10 debug messages>
+Removed 3613 unused cells and 6360 unused wires.
+
+5.52.14.7. Executing ABC_OPS_REINTEGRATE pass (reintegrate ABC mapped design into module).
+ABC RESULTS:              $lut cells:      895
+ABC RESULTS:   $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 cells:       46
+ABC RESULTS:           input signals:       83
+ABC RESULTS:          output signals:        4
+<suppressed ~1967 debug messages>
+Removing temp directory.
+
+5.52.15. Executing TECHMAP pass (map to technology primitives).
+
+5.52.15.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/abc9_unmap.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/abc9_unmap.v' to AST representation.
+Generating RTLIL representation for module `$__DFF_x__$abc9_flop'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Successfully finished Verilog frontend.
+
+5.52.15.2. Continuing TECHMAP pass.
+Using template $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 for cells of type $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1.
+No more expansions possible.
+<suppressed ~53 debug messages>
+
+5.53. Executing ICE40_WRAPCARRY pass (wrap carries).
+
+5.54. Executing TECHMAP pass (map to technology primitives).
+
+5.54.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/ff_map.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/ff_map.v' to AST representation.
+Generating RTLIL representation for module `$_DFF_N_'.
+Generating RTLIL representation for module `$_DFF_P_'.
+Generating RTLIL representation for module `$_DFFE_NP_'.
+Generating RTLIL representation for module `$_DFFE_PP_'.
+Generating RTLIL representation for module `$_DFF_NP0_'.
+Generating RTLIL representation for module `$_DFF_NP1_'.
+Generating RTLIL representation for module `$_DFF_PP0_'.
+Generating RTLIL representation for module `$_DFF_PP1_'.
+Generating RTLIL representation for module `$_DFFE_NP0P_'.
+Generating RTLIL representation for module `$_DFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFF_NP0_'.
+Generating RTLIL representation for module `$_SDFF_NP1_'.
+Generating RTLIL representation for module `$_SDFF_PP0_'.
+Generating RTLIL representation for module `$_SDFF_PP1_'.
+Generating RTLIL representation for module `$_SDFFCE_NP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_NP1P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP1P_'.
+Successfully finished Verilog frontend.
+
+5.54.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~22 debug messages>
+Removed 106 unused cells and 3577 unused wires.
+
+5.55. Executing OPT_LUT pass (optimize LUTs).
+Discovering LUTs.
+Number of LUTs:      938
+  1-LUT                4
+  2-LUT              159
+  3-LUT              235
+  4-LUT              540
+  with \SB_CARRY    (#0)   37
+  with \SB_CARRY    (#1)   37
+
+Eliminating LUTs.
+Number of LUTs:      938
+  1-LUT                4
+  2-LUT              159
+  3-LUT              235
+  4-LUT              540
+  with \SB_CARRY    (#0)   37
+  with \SB_CARRY    (#1)   37
+
+Combining LUTs.
+Number of LUTs:      926
+  1-LUT                4
+  2-LUT              145
+  3-LUT              228
+  4-LUT              549
+  with \SB_CARRY    (#0)   37
+  with \SB_CARRY    (#1)   37
+
+Eliminated 0 LUTs.
+Combined 12 LUTs.
+<suppressed ~5988 debug messages>
+
+5.56. Executing TECHMAP pass (map to technology primitives).
+
+5.56.1. Executing Verilog-2005 frontend: /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v
+Parsing Verilog input from `/home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v' to AST representation.
+Generating RTLIL representation for module `$lut'.
+Successfully finished Verilog frontend.
+
+5.56.2. Continuing TECHMAP pass.
+Using template $paramod$fd904e9e35cfd343a9df248824bd3f1408724879$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000001 for cells of type $lut.
+Using template $paramod$b682259fa0961f799c70a383f9c1110fa25ca5c9$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010000 for cells of type $lut.
+Using template $paramod$a59507d273cd827eb6c46c37820d50a1b717efdf$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0001 for cells of type $lut.
+Using template $paramod$6e238df02989b317f10820a22773676e71120644$lut for cells of type $lut.
+Using template $paramod$658b9ed803f0d3d335616d3858b53e0a2522f1e8$lut for cells of type $lut.
+Using template $paramod$413d040dcd860cd74ca61a70644516a95d328ae7$lut for cells of type $lut.
+Using template $paramod$9d707d218adbd63b6f9a0c79d7ee037306fb6296$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10000000 for cells of type $lut.
+Using template $paramod$8a77a4b825e7cd0e2a0cbe1bb8ec99794d7f5906$lut for cells of type $lut.
+Using template $paramod$571404c0889eaf57f492cb5e37f8acb5df5852f9$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1000 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0010 for cells of type $lut.
+Using template $paramod$990f0fb2b3d003f8b16e47a6e2203c03f05c2581$lut for cells of type $lut.
+Using template $paramod$c958b3a888f937f082b94811ff62d71e32a2b4eb$lut for cells of type $lut.
+Using template $paramod$2ec6422db00d358fc7469efce6208bffbc8521cd$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00100000 for cells of type $lut.
+Using template $paramod$11ec7271d8e6e5aeaace08c13e4c601f10e31038$lut for cells of type $lut.
+Using template $paramod$00b8dd8b73561ad6988b03b6600fc178778f4822$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0100 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00101010 for cells of type $lut.
+Using template $paramod$bba54c1ef87367812b4c15f4aed5ac70773df775$lut for cells of type $lut.
+Using template $paramod$58df2c605746858c7e53492c8f57d6f1fafa12d2$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000111 for cells of type $lut.
+Using template $paramod$9cc51547ab44a72dd506ee5bb84a864365a103da$lut for cells of type $lut.
+Using template $paramod$db08fd84fb3c4d6a41eaec6adfffe445fb7eb17f$lut for cells of type $lut.
+Using template $paramod$52953750219effadf43093a566baf492fdd6b6c8$lut for cells of type $lut.
+Using template $paramod$179512a187da069f3b79ef6612a41e494e7d54b6$lut for cells of type $lut.
+Using template $paramod$9e354de8d358bf081aa0c089488ea3bc5b7c2fd9$lut for cells of type $lut.
+Using template $paramod$e6a488add0b5a2d742e2ae29f62ce7616e04271d$lut for cells of type $lut.
+Using template $paramod$3702268f692b8bf258e428f65d3bca4e1f76d98b$lut for cells of type $lut.
+Using template $paramod$169e3ff199948acb6289d60ee69a6cbdb1d4057e$lut for cells of type $lut.
+Using template $paramod$018d71a0fe325d6362687fe53ac13dd6340e400d$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010101 for cells of type $lut.
+Using template $paramod$29e6d4598488760861f6b73d2b7f65cb302fdcde$lut for cells of type $lut.
+Using template $paramod$eaea85d27cc0950ed001348e061727a194f5cf9c$lut for cells of type $lut.
+Using template $paramod$fca001e3e0b52158a872e76e56c01ec10dfbb1de$lut for cells of type $lut.
+Using template $paramod$baa9d2fb2d21010939721b85aa9f11effe0b53c4$lut for cells of type $lut.
+Using template $paramod$f8f63b209b7230e81958663ff24fef1613156af7$lut for cells of type $lut.
+Using template $paramod$712505941a295086314c22735153725461a87f4a$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00110010 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001101 for cells of type $lut.
+Using template $paramod$193d365ba3260f56de4ca734b1cedcf9dc72302b$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11100100 for cells of type $lut.
+Using template $paramod$10b7b810a6a6f18bc62789393bbe16e6a166c87b$lut for cells of type $lut.
+Using template $paramod$9fc14cb0ba5120a1da0c687a9fb19472f206fdfe$lut for cells of type $lut.
+Using template $paramod$32abbd1d449a67fb913b4733374e345d4c17175b$lut for cells of type $lut.
+Using template $paramod$1b53a9695a0f80de7517b50863b438fd2b7f56da$lut for cells of type $lut.
+Using template $paramod$b7685cb0c8a6753256bc84bc31d36a443c15fab7$lut for cells of type $lut.
+Using template $paramod$368ece0cbe0dd8813956f5c0ea41432c34a980c2$lut for cells of type $lut.
+Using template $paramod$5348912da867a611a8088b6b8b27a62d65f1de6e$lut for cells of type $lut.
+Using template $paramod$6b0849254d6c87461fb93e37cc18f089f61eb912$lut for cells of type $lut.
+Using template $paramod$cad45b6c9da81941161a13849773fe2ed4bc1c6f$lut for cells of type $lut.
+Using template $paramod$a50be0e6fa3a01511bb234559cb74fb8bd3e2061$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11011000 for cells of type $lut.
+Using template $paramod$fb4ed309581bcd972f41afa8566ae8b9812c7f6c$lut for cells of type $lut.
+Using template $paramod$19f568890ed784cb1efc3ce1b67eed20a6c54d9a$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000010 for cells of type $lut.
+Using template $paramod$a1d323730045824cfc84bb9f4ee8031f1c4dcc9e$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01110000 for cells of type $lut.
+Using template $paramod$b431bfd938e35871dd0b7668e1503c7e8b9d491c$lut for cells of type $lut.
+Using template $paramod$3a0a392069bc969f34c65c546a8c56fbbb67e282$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010011 for cells of type $lut.
+Using template $paramod$f5f41ee5d60dede31a2b59f58ec46b167939d713$lut for cells of type $lut.
+Using template $paramod$620586420e818d3afa7e5b51fcf19f5c6ea83ad4$lut for cells of type $lut.
+Using template $paramod$a63014c5e66a56dc5e61848489c809a59ebe7c34$lut for cells of type $lut.
+Using template $paramod$5c36a508e8885449eeca65fa0c02b7154f6a3130$lut for cells of type $lut.
+Using template $paramod$873c285bdccf0ac2b60d2304ea5cd14bf211d2a6$lut for cells of type $lut.
+Using template $paramod$3ae9f1cda205b669870c653a21d45eee50078e98$lut for cells of type $lut.
+Using template $paramod$4853050665c020c8d21fb1a749196950a09d9df8$lut for cells of type $lut.
+Using template $paramod$068092ddede495d8462ffe530e6d91711913edbc$lut for cells of type $lut.
+Using template $paramod$94ac66a11090dca84889e55fcf03297912a5b7ec$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11100010 for cells of type $lut.
+Using template $paramod$18455d4fd1270af2266bf4bb1c44971b2eb6b37a$lut for cells of type $lut.
+Using template $paramod$ea5280fce2698f0f291737e66fca69a1d9d058e1$lut for cells of type $lut.
+Using template $paramod$c8f16510db975553c8b0be1064e8f5234175f8a8$lut for cells of type $lut.
+Using template $paramod$219b71aec9a19e7a27754ed85a7d6cdad9e5ec96$lut for cells of type $lut.
+Using template $paramod$f9813472aa48e533b3838c6f2316dc2e78c66111$lut for cells of type $lut.
+Using template $paramod$d6ca727e39f31d51d29072e0f33aa09c65e37336$lut for cells of type $lut.
+Using template $paramod$df23d368a6ae8908771963811f5ab56f622887ca$lut for cells of type $lut.
+Using template $paramod$694c95659b447cef99dd4cdbd49b87dfd5f6c806$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10010000 for cells of type $lut.
+Using template $paramod$272652f6c6fbe9a75eff76e45cc7e2788835518b$lut for cells of type $lut.
+Using template $paramod$beae4210b922fc9ba2fcc4008a7474b475e38c50$lut for cells of type $lut.
+Using template $paramod$c28a8b7ce0535d090c4cfb52e9c74affd52b110c$lut for cells of type $lut.
+Using template $paramod$a5516fc31d1e552de2435200bb732b4d4ad63a9c$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1101 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11100000 for cells of type $lut.
+Using template $paramod$f9e6b8c8bbaa4b164a91075c553341d15958d0ba$lut for cells of type $lut.
+Using template $paramod$daac9b1e7bb2ac018f7132a3fbe0026ddd7b1a71$lut for cells of type $lut.
+Using template $paramod$a50bbaf70b48eb6d78317eddf4f7e11e8988acec$lut for cells of type $lut.
+Using template $paramod$8c11a155773d2e4aba9b1022fc059160b55313e8$lut for cells of type $lut.
+Using template $paramod$1ec3fb8fd1fa98216cb96b4422de32c4ba5f6c9c$lut for cells of type $lut.
+Using template $paramod$9dd298ae76fb41ac94779a83c068607fbc09ce4f$lut for cells of type $lut.
+Using template $paramod$728e616c918eb05878d70b2bb240e381ea2847b9$lut for cells of type $lut.
+Using template $paramod$f24ba3ced4b870f8e829f5ac5a8af88573350e6f$lut for cells of type $lut.
+Using template $paramod$30305e55a780880b9c824fe3509a4d981acb0f2b$lut for cells of type $lut.
+Using template $paramod$364c9ffbffac467d60dfec81bba4e18476c15602$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001000 for cells of type $lut.
+Using template $paramod$82b4a585d1edcb5c6e755dc9bd3392228a1c1304$lut for cells of type $lut.
+Using template $paramod$37c9af120c85145419565a9ccf4ceb7397fbbe92$lut for cells of type $lut.
+Using template $paramod$0a4d85497e20c50068555dd5ad9ad3a7952cab73$lut for cells of type $lut.
+Using template $paramod$4d7f17f71543a1e7fc1835bd79c4827a43f2e844$lut for cells of type $lut.
+Using template $paramod$f07e8a9c88f9f5be8f1c8e37472aa1d47f52231b$lut for cells of type $lut.
+Using template $paramod$b2e8d279775d333b39e310bd45fd5952acdde290$lut for cells of type $lut.
+Using template $paramod$c1a19a87ccbbb03d43a72335db63f692ddf82cc1$lut for cells of type $lut.
+Using template $paramod$1bf62ab10e48d71d6497bccacf5c70420c470fe9$lut for cells of type $lut.
+Using template $paramod$101238f3d8d49ab12a9b49a2f01cd503b26e9c61$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0111 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00100011 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00101000 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001110 for cells of type $lut.
+Using template $paramod$71039eaa750b63c13b47d102108a4d1b67d00b7c$lut for cells of type $lut.
+Using template $paramod$e49f6e3576ef1a6d2f58c54414dbb786af8cc869$lut for cells of type $lut.
+Using template $paramod$b93d1ea7a612a32c185108f67a153d44ffb9aac2$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000100 for cells of type $lut.
+Using template $paramod$e51a8a571bee774247b38f52d6e85fd62ae52cea$lut for cells of type $lut.
+Using template $paramod$2955ab75367a3dc9d6f50d3655eebcd4f615031f$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001011 for cells of type $lut.
+Using template $paramod$15efa44280f2a77bf023b68f95d9df5681d9dd99$lut for cells of type $lut.
+Using template $paramod$153c6cdaaddbc43e6ef3facd06aa851de33910ae$lut for cells of type $lut.
+Using template $paramod$734cd1512f671d92bc4f41153da0d9781801dd98$lut for cells of type $lut.
+Using template $paramod$06e62c2045624c211a1abe4f2f36c8f22c688165$lut for cells of type $lut.
+Using template $paramod$4fd3428c4b8b1accf8f8fb4bb88555a2b5fa688d$lut for cells of type $lut.
+Using template $paramod$7ffc04c088a4897014506d1e561a14b627924059$lut for cells of type $lut.
+Using template $paramod$e5f3577946f60d63352a885a0122ac782d653d41$lut for cells of type $lut.
+Using template $paramod$ab8bb87959c5d7cfa27886cee1355b38e054a61a$lut for cells of type $lut.
+Using template $paramod$f626b575273537b3090dbe5d04b27b283ec9a192$lut for cells of type $lut.
+Using template $paramod$ec6c71d259df49ae0842190ffaff1179e43a8db4$lut for cells of type $lut.
+Using template $paramod$6d6beead1425af15cf78b27fd9b11b41b5d4bce8$lut for cells of type $lut.
+Using template $paramod$1780bd352ec1af971e2f8a4e64b861091a94595b$lut for cells of type $lut.
+Using template $paramod$71d951b20e73043168c1656217d126e617052faa$lut for cells of type $lut.
+Using template $paramod$f7a897257decedfb6cc642e53d65fef7fc0df390$lut for cells of type $lut.
+Using template $paramod$62fb31b1a783eac472264027492b859f55ad08ed$lut for cells of type $lut.
+Using template $paramod$b1c1fcc81573437ec158d7c629938862148f7151$lut for cells of type $lut.
+Using template $paramod$cd6c4b4da6d8737b72fd2dc8f5d83d8967445809$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11001010 for cells of type $lut.
+Using template $paramod$20798777255c214e32de3304ce8faa1fdfa2f474$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01000000 for cells of type $lut.
+Using template $paramod$902f3f80d28fe121a25663173761e546b1d88e2d$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10100010 for cells of type $lut.
+Using template $paramod$d9922e15eb5da1acc26e937540cc16b16c2ad42c$lut for cells of type $lut.
+Using template $paramod$7d35f3eb4056e6484203c99fe42cfcf1dfaba704$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01001100 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10110000 for cells of type $lut.
+Using template $paramod$04b674496422df8889c01c3744b94097628ccfbc$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11010000 for cells of type $lut.
+Using template $paramod$4e79aa6839e287ee36e65fa83c13a532a028e9cd$lut for cells of type $lut.
+Using template $paramod$a4640096cbef09c4ef8613155a589c40164ac034$lut for cells of type $lut.
+Using template $paramod$8e44661def013b6bf9fe6f8b049ef2c838d749f9$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10101100 for cells of type $lut.
+Using template $paramod$81902c495b1d79032cbf18c600cc5710caf46d03$lut for cells of type $lut.
+Using template $paramod$703a13a751e631ef123f38f7d2125aeabec0f94c$lut for cells of type $lut.
+Using template $paramod$ba7b4568c306470a7f204c239212739869e234a1$lut for cells of type $lut.
+Using template $paramod$2ea69c779d6c1b79ac5a87b0d1523c67d5628dba$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10111111 for cells of type $lut.
+Using template $paramod$6b7c9c56fc2a32a479d463d5f3b0d3f4673b67f1$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000001\LUT=2'01 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1110 for cells of type $lut.
+Using template $paramod$908a274b55b4a97121027dd10242798b841faf7a$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11111110 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11110111 for cells of type $lut.
+Using template $paramod$5b4b4ed558983d9f3ab4c896a7a011d129b0db9a$lut for cells of type $lut.
+Using template $paramod$027b71830bd0fbfb04ad11206c5a0de76ed9d3f5$lut for cells of type $lut.
+Using template $paramod$66e741791413519a466d4f44240bc83d3a191818$lut for cells of type $lut.
+Using template $paramod$7417d5c14ea88af43c40449968b06e971c31e1c3$lut for cells of type $lut.
+Using template $paramod$432f26b811c14bf54c5e87c8670ec65cbcaf38ac$lut for cells of type $lut.
+Using template $paramod$301321002cb28483434a813b17302088bf27b78e$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11001110 for cells of type $lut.
+Using template $paramod$b419810ab1d51da1962917a1949cecc5f27935eb$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11110100 for cells of type $lut.
+Using template $paramod$70f68cc10fbeada9b6fa90c3bb75475e348ca467$lut for cells of type $lut.
+Using template $paramod$d0cfbfa794431f7e2ccafbbeaaefbd5ed7deeac7$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11110010 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1011 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11101010 for cells of type $lut.
+Using template $paramod$f907cce013dd0aa5283ac92649dd37951ba7ce61$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11011111 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11011100 for cells of type $lut.
+Using template $paramod$4b544f91022bca4281a618411346553c7c590f28$lut for cells of type $lut.
+Using template $paramod$1e66e926164e6462a8179be1078ea3b9daa3e399$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10101110 for cells of type $lut.
+Using template $paramod$d0f38a65bef8d9a879a1b1d9ea0674536118587c$lut for cells of type $lut.
+Using template $paramod$de5328836923c44c99600bcab852423201246f91$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01000011 for cells of type $lut.
+Using template $paramod$3c5f17c0b89bddf59826405191dcd975ad2784af$lut for cells of type $lut.
+Using template $paramod$ae9b8abdb4f811ce37985dd5106af9cd21223954$lut for cells of type $lut.
+Using template $paramod$46df0bdce53054d48e1bf3b89777e624402baad3$lut for cells of type $lut.
+Using template $paramod$8d8a6111e2a82db0bfbd78666fa69c753d8df004$lut for cells of type $lut.
+Using template $paramod$9ea238b3c4036add2bd96e5aaac8768e1ad77c5a$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01011101 for cells of type $lut.
+Using template $paramod$1c2286bef9a6702a426ede0fc9afc3ceab10d154$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11101100 for cells of type $lut.
+Using template $paramod$185a0c4854a2f78821c1522cda05ff3d525f9590$lut for cells of type $lut.
+Using template $paramod$47b2f5a9f58cb4be072657772748a1ab82d6819a$lut for cells of type $lut.
+Using template $paramod$5d16e795d6c582b27c818459b159f81a7f4525c4$lut for cells of type $lut.
+Using template $paramod$121f66828c71d3c18a58c99e9f44b94525cfca81$lut for cells of type $lut.
+Using template $paramod$e1f6f26c595b714b23aaf5b46e4ff285d7dd2807$lut for cells of type $lut.
+No more expansions possible.
+<suppressed ~3129 debug messages>
+Removed 0 unused cells and 2232 unused wires.
+
+5.57. Executing AUTONAME pass.
+Renamed 2034 objects in module top_load_flash.
+<suppressed ~2034 debug messages>
+
+5.58. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `top_load_flash'. Setting top module to top_load_flash.
+
+5.58.1. Analyzing design hierarchy..
+Top module:  \top_load_flash
+
+5.58.2. Analyzing design hierarchy..
+Top module:  \top_load_flash
+Removed 0 unused modules.
+
+5.59. Printing statistics.
+
+=== top_load_flash ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      698 wires
+     2074 wire bits
+      698 public wires
+     2074 public wire bits
+        5 ports
+        5 port bits
+        7 cells
+        4   $_TBUF_
+        3   $scopeinfo
+     1427 submodules
+       40   SB_CARRY
+       32   SB_DFF
+      256   SB_DFFE
+      128   SB_DFFESR
+        1   SB_DFFESS
+       44   SB_DFFSR
+      926   SB_LUT4
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+        7 top_load_flash
+
+        +----------Count including submodules.
+        | 
+      698 wires
+     2074 wire bits
+      698 public wires
+     2074 public wire bits
+        5 ports
+        5 port bits
+        - memories
+        - memory bits
+        - processes
+        7 cells
+        4   $_TBUF_
+        3   $scopeinfo
+     1427 submodules
+       40   SB_CARRY
+       32   SB_DFF
+      256   SB_DFFE
+      128   SB_DFFESR
+        1   SB_DFFESS
+       44   SB_DFFSR
+      926   SB_LUT4
+
+5.60. Executing CHECK pass (checking for obvious problems).
+Checking module top_load_flash...
+Found and reported 0 problems.
+
+5.61. Executing JSON backend.
+
+6. Executing CHECK pass (checking for obvious problems).
+Checking module top_load_flash...
+Found and reported 0 problems.
+
+7. Printing statistics.
+
+=== top_load_flash ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      698 wires
+     2074 wire bits
+      698 public wires
+     2074 public wire bits
+        5 ports
+        5 port bits
+     1434 cells
+        4   $_TBUF_
+        3   $scopeinfo
+       40   SB_CARRY
+       32   SB_DFF
+      256   SB_DFFE
+      128   SB_DFFESR
+        1   SB_DFFESS
+       44   SB_DFFSR
+      926   SB_LUT4
+
+Warnings: 1 unique messages, 4 total
+End of script. Logfile hash: 14e32752d1, time: 3.92s, user: 2.00s, system: 0.33s, MEM: 53.57 MB peak
+Yosys 0.70+176 (git sha1 365bb887b, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 22% 26x read_verilog (0 sec), 18% 1x abc9_exe (0 sec), ...

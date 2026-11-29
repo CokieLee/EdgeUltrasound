@@ -1,0 +1,239 @@
+Info: constrained 'clk' to bel 'X19/Y0/io1'
+Info: constrained 'spi_sck' to bel 'X24/Y0/io0'
+Info: constrained 'spi_mosi' to bel 'X23/Y0/io0'
+Info: constrained 'spi_miso' to bel 'X23/Y0/io1'
+Info: constrained 'flash_cs_n' to bel 'X24/Y0/io1'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:      261 LCs used as LUT4 only
+Info:      133 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:       56 LCs used as DFF only
+Info: Packing carries..
+Info:        2 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        0 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk$SB_IO_IN (fanout 189)
+Info: promoting startup_SB_LUT4_I3_O [reset] (fanout 90)
+Info: promoting reader.reading_payload_SB_LUT4_I2_O_SB_LUT4_I2_O [cen] (fanout 51)
+Info: Constraining chains...
+Info:        6 LCs used to legalise carry chains.
+Info: Checksum: 0x3e2b1480
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:     460/   5280     8%
+Info: 	        ICESTORM_RAM:       0/     30     0%
+Info: 	               SB_IO:       5/     39    12%
+Info: 	               SB_GB:       3/      8    37%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_HFOSC:       0/      1     0%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       0/      4     0%
+Info: 	      SB_FILTER_50NS:       0/      2     0%
+
+Info: Placed 5 cells based on constraints.
+Info: Creating initial analytic placement for 406 cells, random placement wirelen = 11957.
+Info:     at initial placer iter 0, wirelen = 83
+Info:     at initial placer iter 1, wirelen = 83
+Info:     at initial placer iter 2, wirelen = 83
+Info:     at initial placer iter 3, wirelen = 83
+Info: Running main analytical placer, max placement attempts per cell = 27378.
+Info:     at iteration #1, type ALL: wirelen solved = 83, spread = 1832, legal = 1994; time = 0.01s
+Info:     at iteration #2, type ALL: wirelen solved = 169, spread = 1393, legal = 1594; time = 0.01s
+Info:     at iteration #3, type ALL: wirelen solved = 279, spread = 1327, legal = 1508; time = 0.01s
+Info:     at iteration #4, type ALL: wirelen solved = 300, spread = 1183, legal = 1460; time = 0.01s
+Info:     at iteration #5, type ALL: wirelen solved = 280, spread = 1134, legal = 1460; time = 0.01s
+Info:     at iteration #6, type ALL: wirelen solved = 381, spread = 1178, legal = 1317; time = 0.01s
+Info:     at iteration #7, type ALL: wirelen solved = 440, spread = 1235, legal = 1405; time = 0.01s
+Info:     at iteration #8, type ALL: wirelen solved = 488, spread = 1221, legal = 1385; time = 0.01s
+Info:     at iteration #9, type ALL: wirelen solved = 491, spread = 1092, legal = 1319; time = 0.01s
+Info:     at iteration #10, type ALL: wirelen solved = 514, spread = 1096, legal = 1419; time = 0.01s
+Info:     at iteration #11, type ALL: wirelen solved = 503, spread = 1115, legal = 1289; time = 0.01s
+Info:     at iteration #12, type ALL: wirelen solved = 549, spread = 1409, legal = 1468; time = 0.01s
+Info:     at iteration #13, type ALL: wirelen solved = 655, spread = 1169, legal = 1405; time = 0.01s
+Info:     at iteration #14, type ALL: wirelen solved = 555, spread = 1206, legal = 1411; time = 0.01s
+Info:     at iteration #15, type ALL: wirelen solved = 576, spread = 1419, legal = 1532; time = 0.01s
+Info:     at iteration #16, type ALL: wirelen solved = 691, spread = 1286, legal = 1376; time = 0.01s
+Info: HeAP Placer Time: 0.25s
+Info:   of which solving equations: 0.18s
+Info:   of which spreading cells: 0.01s
+Info:   of which strict legalisation: 0.02s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 99, wirelen = 1289
+Info:   at iteration #5: temp = 0.000000, timing cost = 103, wirelen = 1053
+Info:   at iteration #10: temp = 0.000000, timing cost = 101, wirelen = 971
+Info:   at iteration #12: temp = 0.000000, timing cost = 101, wirelen = 958 
+Info: SA placement time 0.16s
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 36.24 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> <async>                      : 6.90 ns
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 4.67 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 15.14 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 55742,  56954) |*********************+
+Info: [ 56954,  58166) | 
+Info: [ 58166,  59378) | 
+Info: [ 59378,  60590) | 
+Info: [ 60590,  61802) |+
+Info: [ 61802,  63014) |****+
+Info: [ 63014,  64226) |****+
+Info: [ 64226,  65438) |*****+
+Info: [ 65438,  66650) |**********+
+Info: [ 66650,  67862) |************+
+Info: [ 67862,  69074) |*************************+
+Info: [ 69074,  70286) |************************************************************ 
+Info: [ 70286,  71498) |***********************************+
+Info: [ 71498,  72710) |************+
+Info: [ 72710,  73922) |*************** 
+Info: [ 73922,  75134) |***************************+
+Info: [ 75134,  76346) |**************+
+Info: [ 76346,  77558) |******+
+Info: [ 77558,  78770) |***********************+
+Info: [ 78770,  79982) |********************************************************+
+Info: Checksum: 0x2bee0891
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 1548 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       95        884 |   95   884 |       675|       0.26       0.26|
+Info:       1937 |      308       1583 |  213   699 |         0|       0.16       0.43|
+Info: Routing complete.
+Info: Router1 time 0.43s
+Info: Checksum: 0x670d5952
+
+Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source reader.state_SB_DFFESR_Q_2_D_SB_LUT4_O_LC.O
+Info:    routing  2.95  4.34 Net reader.cs_n_SB_DFFESS_Q_E_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3[0] (20,6) -> (18,5)
+Info:                          Sink go_SB_LUT4_I1_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  5.55 Source go_SB_LUT4_I1_I3_SB_LUT4_O_LC.O
+Info:    routing  1.76  7.31 Net go_SB_LUT4_I1_I3[1] (18,5) -> (17,4)
+Info:                          Sink go_SB_LUT4_I1_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  8.18 Source go_SB_LUT4_I1_LC.O
+Info:    routing  1.76  9.94 Net go_SB_LUT4_I1_O[2] (17,4) -> (18,4)
+Info:                          Sink reader.owns_bus_SB_DFFESR_Q_E_SB_LUT4_O_I2_SB_LUT4_I3_I0_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  11.15 Source reader.owns_bus_SB_DFFESR_Q_E_SB_LUT4_O_I2_SB_LUT4_I3_I0_SB_LUT4_O_LC.O
+Info:    routing  1.76  12.91 Net reader.owns_bus_SB_DFFESR_Q_E_SB_LUT4_O_I2[0] (18,4) -> (17,5)
+Info:                          Sink reader.state_SB_DFFESR_Q_2_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  13.78 Source reader.state_SB_DFFESR_Q_2_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  15.54 Net reader.state_SB_DFFESR_Q_2_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_I3_O[0] (17,5) -> (17,5)
+Info:                          Sink reader.status_SB_DFFESR_Q_E_SB_LUT4_O_I3_SB_LUT4_O_1_LC.I2
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  16.75 Source reader.status_SB_DFFESR_Q_E_SB_LUT4_O_I3_SB_LUT4_O_1_LC.O
+Info:    routing  1.76  18.51 Net reader.status_SB_DFFESR_Q_E_SB_LUT4_O_I3[3] (17,5) -> (17,5)
+Info:                          Sink reader.status_SB_DFFESR_Q_E_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  19.38 Source reader.status_SB_DFFESR_Q_E_SB_LUT4_O_LC.O
+Info:    routing  3.43  22.81 Net reader.status_SB_DFFESR_Q_E (17,5) -> (17,5)
+Info:                          Sink reader.status_SB_DFFESR_Q_1_D_SB_LUT4_O_LC.CEN
+Info:      setup  0.10  22.91 Source reader.status_SB_DFFESR_Q_1_D_SB_LUT4_O_LC.CEN
+Info: 7.73 ns logic, 15.19 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> '<async>':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source flash_cs_n$sb_io.D_IN_0
+Info:    routing  2.95  2.95 Net flash_cs_n$SB_IO_IN (24,0) -> (21,1)
+Info:                          Sink spi_miso_$_TBUF__Y_E_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  4.16 Source spi_miso_$_TBUF__Y_E_SB_LUT4_O_LC.O
+Info:    routing  3.06  7.21 Net spi_miso_$_TBUF__Y_E (21,1) -> (23,0)
+Info:                          Sink spi_miso$sb_io.OUTPUT_ENABLE
+Info: 1.21 ns logic, 6.01 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source spi_miso$sb_io.D_IN_0
+Info:    routing  4.25  4.25 Net spi_miso$SB_IO_IN (23,0) -> (17,6)
+Info:                          Sink reader.rx_SB_DFFESR_Q_7_DFFLC.I0
+Info:                          Defined in:
+Info:                               rtl/top_flash_frame.sv:7.35-7.43
+Info:      setup  1.23  5.48 Source reader.rx_SB_DFFESR_Q_7_DFFLC.I0
+Info: 1.23 ns logic, 4.25 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source link.outgoing_SB_DFFESR_Q_7_D_SB_LUT4_O_LC.O
+Info:    routing  2.30  3.69 Net link.outgoing[4] (13,4) -> (11,4)
+Info:                          Sink link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_I3_SB_LUT4_O_1_LC.I0
+Info:                          Defined in:
+Info:                               rtl/spi_byte_link.sv:17.15-17.23
+Info:      logic  1.28  4.98 Source link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_I3_SB_LUT4_O_1_LC.O
+Info:    routing  2.30  7.28 Net link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_I3[2] (11,4) -> (12,4)
+Info:                          Sink link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  8.16 Source link.outgoing_valid_SB_LUT4_I0_O_SB_LUT4_O_1_LC.O
+Info:    routing  1.76  9.92 Net link.outgoing_valid_SB_LUT4_I0_O[2] (12,4) -> (12,3)
+Info:                          Sink spi_miso_$_TBUF__Y_A_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/beepborp/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  11.12 Source spi_miso_$_TBUF__Y_A_SB_LUT4_O_LC.O
+Info:    routing  4.04  15.16 Net spi_miso_$_TBUF__Y_A (12,3) -> (23,0)
+Info:                          Sink spi_miso$sb_io.D_OUT_0
+Info: 4.75 ns logic, 10.41 ns routing
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 43.64 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> <async>                      : 7.21 ns
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 5.48 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 15.16 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 60420,  61367) |**********************+
+Info: [ 61367,  62314) |*****+
+Info: [ 62314,  63261) |*+
+Info: [ 63261,  64208) |**+
+Info: [ 64208,  65155) |***+
+Info: [ 65155,  66102) |***+
+Info: [ 66102,  67049) |************+
+Info: [ 67049,  67996) |***********+
+Info: [ 67996,  68943) |*******+
+Info: [ 68943,  69890) |*******+
+Info: [ 69890,  70837) |*****************************+
+Info: [ 70837,  71784) |********************************************+
+Info: [ 71784,  72731) |*********+
+Info: [ 72731,  73678) |***********************************************+
+Info: [ 73678,  74625) |*************+
+Info: [ 74625,  75572) |**************************+
+Info: [ 75572,  76519) |**********+
+Info: [ 76519,  77466) |***+
+Info: [ 77466,  78413) |************************+
+Info: [ 78413,  79360) |************************************************************ 
+
+Info: Program finished normally.

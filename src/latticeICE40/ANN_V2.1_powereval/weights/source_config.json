@@ -1,0 +1,43 @@
+{
+  "model": "analog_skip8",
+  "parameters": 665,
+  "seed": 42,
+  "epochs": 60,
+  "lr": 0.003,
+  "weight_decay": 0.01,
+  "beta": 0.875,
+  "threshold": 0.5,
+  "gain": 81.0234375,
+  "clip": 5.0,
+  "target_mean": 17.43912124633789,
+  "train_rats": [
+    7,
+    14,
+    2,
+    19,
+    5,
+    11,
+    1,
+    16,
+    9,
+    20,
+    4,
+    13,
+    8,
+    17,
+    3,
+    12
+  ],
+  "validation_rats": [
+    6,
+    10,
+    15,
+    18
+  ],
+  "steps": 16,
+  "features": 64,
+  "hidden_width": 8,
+  "architecture": "64-8-8-1 plus biasless 64-1 skip",
+  "readout": "mean pre-ReLU second layer voltage",
+  "input": "original integer RF; not frame-max normalized"
+}
