@@ -37,6 +37,10 @@ The embedded projects generally use Python host scripts to load inputs and colle
 
 **UPduino.** The Lattice projects use the same simulation and synthesis tools. `nextpnr-ice40` places and routes the design, `icepack` generates the `.bin` bitstream, and `iceprog` writes it to the board. FPGA bitstreams are included alongside the source projects.
 
+
+## Quantization experiments
+**quantization** contains the code needed to analyze and reproduce results of quantization of the SNN and ANN. For reproducing results read the quantization_notes.md file
+
 ## Earlier experiments
 
 - [`reports/`](reports) contains midterm outputs from the initial CNN and convolutional SNN.
